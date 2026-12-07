@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rankora — SEO Autopilot That Proves Its Results</title>
+<meta name="description" content="Rankora finds keywords from your real Google Search Console data, writes articles you approve, publishes to any website — no CMS needed — and shows you the rankings it earned.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rankora — SEO Autopilot That Proves Its Results">
+<meta property="og:description" content="Real search data in. Native pages out. You approve every article, and the scoreboard shows what ranked.">
+<meta property="og:site_name" content="Rankora">
+<meta property="og:url" content="https://tryrankora.com/">
+<link rel="canonical" href="https://tryrankora.com/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Rankora","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"SEO autopilot that uses your real search data, publishes to any website, and proves its results.","offers":[{"@type":"Offer","name":"Starter","price":"19","priceCurrency":"USD"},{"@type":"Offer","name":"Growth","price":"39","priceCurrency":"USD"},{"@type":"Offer","name":"BYO Key","price":"9","priceCurrency":"USD"}]}
+</script>
+<style>
+  :root {
+    --bg:#0b0f14; --bg2:#0e141b; --panel:#121820; --line:#1f2935;
+    --text:#e8eaed; --muted:#8b97a3; --accent:#39c07a; --accent2:#2da367;
+    --warn:#e0a63a; --danger:#e05a5a;
+  }
+  * { box-sizing:border-box; margin:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; line-height:1.6; }
+  a { color:var(--accent); text-decoration:none; }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
+
+  header { position:sticky; top:0; z-index:10; background:rgba(11,15,20,.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .nav { display:flex; align-items:center; gap:28px; padding:16px 0; }
+  .logo { font-size:21px; font-weight:800; letter-spacing:.5px; color:var(--text); }
+  .logo span { color:var(--accent); }
+  .nav a.item { color:var(--muted); font-size:14.5px; }
+  .nav a.item:hover { color:var(--text); }
+  .nav .cta { margin-left:auto; }
+  .btn { display:inline-block; background:var(--accent); color:#06130c; font-weight:700; padding:11px 22px; border-radius:10px; font-size:15px; transition:transform .12s ease, background .15s ease; }
+  .btn:hover { background:#46d98c; transform:translateY(-1px); }
+  .btn.ghost { background:transparent; color:var(--text); border:1px solid var(--line); }
+  .btn.ghost:hover { border-color:var(--muted); background:var(--panel); }
+
+  .hero { padding:90px 0 60px; display:grid; grid-template-columns:1.05fr .95fr; gap:48px; align-items:center; }
+  .kicker { color:var(--accent); font-weight:700; font-size:13.5px; text-transform:uppercase; letter-spacing:1.5px; margin-bottom:14px; }
+  h1 { font-size:46px; line-height:1.12; font-weight:800; letter-spacing:-.5px; }
+  h1 em { color:var(--accent); font-style:normal; }
+  .sub { color:var(--muted); font-size:18.5px; margin:20px 0 30px; max-width:520px; }
+  .hero-ctas { display:flex; gap:14px; align-items:center; }
+  .hero-note { color:var(--muted); font-size:13px; margin-top:14px; }
+
+  .term { background:#0a0e13; border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.45); }
+  .term-bar { display:flex; gap:7px; padding:12px 14px; border-bottom:1px solid var(--line); }
+  .term-bar i { width:11px; height:11px; border-radius:50%; background:#2a3542; }
+  .term-bar i:first-child { background:#e05a5a } .term-bar i:nth-child(2) { background:#e0a63a } .term-bar i:nth-child(3) { background:#39c07a }
+  .term pre { padding:18px 20px; font:13px/1.75 Consolas,'Cascadia Mono',monospace; color:#b9c4cf; overflow-x:auto; }
+  .t-g { color:var(--accent); } .t-y { color:var(--warn); } .t-m { color:#6a7a93; }
+
+  .strip { border-block:1px solid var(--line); background:var(--bg2); }
+  .strip .wrap { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; padding:26px 24px; text-align:center; }
+  .stat b { display:block; font-size:26px; color:var(--accent); }
+  .stat span { color:var(--muted); font-size:13.5px; }
+
+  section { padding:76px 0; }
+  .sec-head { max-width:640px; margin-bottom:46px; }
+  h2 { font-size:32px; font-weight:800; letter-spacing:-.3px; margin-bottom:12px; }
+  .sec-head p { color:var(--muted); font-size:17px; }
+
+  .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:22px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:26px 26px 24px; }
+  .card .ico { font-size:22px; width:44px; height:44px; display:grid; place-items:center; background:rgba(57,192,122,.1); border:1px solid rgba(57,192,122,.3); border-radius:10px; margin-bottom:16px; }
+  .card h3 { font-size:18.5px; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:15px; }
+
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; counter-reset:step; }
+  .step { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:26px; position:relative; }
+  .step::before { counter-increment:step; content:counter(step); position:absolute; top:-16px; left:22px; width:32px; height:32px; display:grid; place-items:center; background:var(--accent); color:#06130c; font-weight:800; border-radius:9px; }
+  .step h3 { font-size:17px; margin:8px 0 8px; }
+  .step p { color:var(--muted); font-size:14.5px; }
+
+  table.cmp { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  .cmp th, .cmp td { padding:15px 18px; text-align:left; border-bottom:1px solid var(--line); font-size:15px; }
+  .cmp th { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.8px; }
+  .cmp th:nth-child(2) { color:var(--accent); }
+  .cmp td:first-child { color:var(--muted); }
+  .yes { color:var(--accent); font-weight:700; }
+  .no { color:var(--danger); }
+  .meh { color:var(--warn); }
+
+  .plans { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; align-items:start; }
+  .plan { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:28px; }
+  .plan.hot { border-color:var(--accent); position:relative; }
+  .plan.hot::before { content:"Most popular"; position:absolute; top:-13px; left:24px; background:var(--accent); color:#06130c; font-size:12px; font-weight:800; padding:3px 12px; border-radius:99px; }
+  .plan h3 { font-size:17px; }
+  .price { font-size:38px; font-weight:800; margin:10px 0 2px; }
+  .price small { font-size:15px; color:var(--muted); font-weight:500; }
+  .plan ul { list-style:none; margin:18px 0 22px; }
+  .plan li { padding:7px 0; color:var(--muted); font-size:14.5px; }
+  .plan li::before { content:"✓  "; color:var(--accent); font-weight:700; }
+
+  details { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px 22px; margin-bottom:12px; }
+  details summary { cursor:pointer; font-weight:600; font-size:15.5px; }
+  details p { color:var(--muted); padding-top:10px; font-size:15px; }
+
+  .final { text-align:center; padding:90px 0; }
+  .final h2 { font-size:36px; }
+  .final p { color:var(--muted); font-size:17px; margin:14px auto 30px; max-width:520px; }
+
+  footer { border-top:1px solid var(--line); padding:30px 0 40px; color:var(--muted); font-size:13.5px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+
+  @media (max-width:860px) {
+    .hero { grid-template-columns:1fr; padding-top:56px; }
+    h1 { font-size:34px; }
+    .grid, .steps, .plans { grid-template-columns:1fr; }
+    .strip .wrap { grid-template-columns:repeat(2,1fr); }
+    .nav { gap:16px; } .nav a.item { display:none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">Rank<span>ora</span></div>
+    <a class="item" href="#how">How it works</a>
+    <a class="item" href="#features">Why Rankora</a>
+    <a class="item" href="#pricing">Pricing</a>
+    <a class="item" href="#faq">FAQ</a>
+    <a class="btn cta" href="#access">Get early access</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="kicker">SEO autopilot, with receipts</div>
+      <h1>SEO content that <em>proves</em> it works</h1>
+      <p class="sub">Rankora finds keywords from your real Google Search Console data, writes articles you approve, publishes them to any website — no CMS required — and then shows you exactly what ranked.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="#access">Get early access</a>
+        <a class="btn ghost" href="#how">See how it works</a>
+      </div>
+      <div class="hero-note">Works with WordPress, static sites, custom apps — anything that serves HTML.</div>
+    </div>
+    <div class="term">
+      <div class="term-bar"><i></i><i></i><i></i></div>
+      <pre>
+<span class="t-g">▸ rankora learn</span> yoursite.com
+  <span class="t-m">palette · fonts · voice · 19 pages mapped</span>
+<span class="t-g">▸ rankora keywords</span>
+  <span class="t-y">"ediscovery software for law firms"</span>  score 6
+  <span class="t-y">"ediscovery software pricing"</span>        score 3
+<span class="t-g">▸ rankora draft</span> --approve-first
+  <span class="t-m">1,671 words · FAQ schema · internal links</span>
+  <span class="t-m">cost: $0.11</span>
+<span class="t-g">▸ status</span>
+  <span class="t-g">✓ live</span> /ediscovery-software-for-law-firms/
+  <span class="t-g">✓ indexing requested — tracking rankings…</span></pre>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <div class="stat"><b>~$0.11</b><span>typical cost per article</span></div>
+      <div class="stat"><b>Any site</b><span>no CMS or plugin required</span></div>
+      <div class="stat"><b>100%</b><span>of articles approved by you</span></div>
+      <div class="stat"><b>1 click</b><span>from approval to published page</span></div>
+    </div>
+  </div>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How it works</h2>
+        <p>Three steps from zero to pages that look hand-built for your site.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Rankora learns your site</h3>
+          <p>Point it at your URL. It extracts your colors, fonts, tone of voice and page map — so everything it writes looks and sounds native.</p>
+        </div>
+        <div class="step">
+          <h3>Real keywords, drafts you approve</h3>
+          <p>Opportunities come from your own Search Console data and live search suggestions — not a black box. Every draft waits in your queue until you say yes.</p>
+        </div>
+        <div class="step">
+          <h3>Publish anywhere, then watch the scoreboard</h3>
+          <p>Approved articles ship as finished pages styled like your site — to WordPress, a folder, a webhook, or plain HTML. Then Rankora tracks what each page earns.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background:var(--bg2); border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Why Rankora beats the autopilots</h2>
+        <p>Most AI SEO tools spray content and show you someone else's charts. Rankora is built on four things they skip.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="ico">📊</div>
+          <h3>Your data, not a black box</h3>
+          <p>Keyword targets come from queries your site already gets impressions for in Google Search Console — the highest-probability wins in SEO — plus live autocomplete mining. Every article has a reason to exist, and you can see it.</p>
+        </div>
+        <div class="card">
+          <div class="ico">🧩</div>
+          <h3>No CMS? No problem</h3>
+          <p>Other tools need WordPress or Shopify. Rankora reads your site's own design and emits finished HTML pages that look native — so custom apps, static sites and hand-built sites get real content pages too.</p>
+        </div>
+        <div class="card">
+          <div class="ico">✅</div>
+          <h3>Approval-first, not spray-and-pray</h3>
+          <p>Google actively demotes mass-produced AI content. Rankora queues drafts for your one-click review, with a volume dial from one a week to daily. Your brand never publishes anything you haven't seen.</p>
+        </div>
+        <div class="card">
+          <div class="ico">🤖</div>
+          <h3>AI search visibility you can measure</h3>
+          <p>FAQ schema, citable summary blocks and entity-rich writing get you quoted by ChatGPT, Perplexity and Gemini — and Rankora checks monthly whether your brand is actually being cited, as a tracked score. Not a vague promise.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Rankora vs. typical AI SEO tools</h2>
+      </div>
+      <table class="cmp">
+        <tr><th></th><th>Rankora</th><th>Typical autopilot</th></tr>
+        <tr><td>Keyword source</td><td class="yes">Your Search Console data</td><td class="no">Black box</td></tr>
+        <tr><td>Works without a CMS</td><td class="yes">Yes — native HTML export</td><td class="no">No</td></tr>
+        <tr><td>Publishing model</td><td class="yes">You approve every article</td><td class="meh">Auto-publishes daily</td></tr>
+        <tr><td>Results reporting</td><td class="yes">Per-article rank &amp; click scoreboard</td><td class="no">Other customers' charts</td></tr>
+        <tr><td>"Ranks on ChatGPT"</td><td class="yes">Measured monthly, per keyword</td><td class="meh">Claimed, unexplained</td></tr>
+        <tr><td>Cost model</td><td class="yes">From $9/mo, bring your own AI key</td><td class="no">$39+/mo subscription</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="pricing" style="background:var(--bg2); border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Simple pricing</h2>
+        <p>Every plan includes site learning, Search Console opportunities, the approval queue, and native publishing. 14-day free trial — an actual trial, no card required.</p>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Starter</h3>
+          <div class="price">$19<small>/mo</small></div>
+          <ul>
+            <li>10 articles per month</li>
+            <li>1 website</li>
+            <li>GSC keyword opportunities</li>
+            <li>Approval queue &amp; native export</li>
+          </ul>
+          <a class="btn ghost" href="#access">Start free trial</a>
+        </div>
+        <div class="plan hot">
+          <h3>Growth</h3>
+          <div class="price">$39<small>/mo</small></div>
+          <ul>
+            <li>30 articles per month</li>
+            <li>3 websites</li>
+            <li>AI Visibility Score (ChatGPT / Perplexity / Gemini)</li>
+            <li>Rank &amp; click scoreboard</li>
+            <li>Content refresh suggestions</li>
+          </ul>
+          <a class="btn" href="#access">Start free trial</a>
+        </div>
+        <div class="plan">
+          <h3>BYO Key</h3>
+          <div class="price">$9<small>/mo</small></div>
+          <ul>
+            <li>Unlimited drafts on your own Anthropic key</li>
+            <li>1 website</li>
+            <li>You pay AI costs directly (~$0.11/article)</li>
+            <li>All core features</li>
+          </ul>
+          <a class="btn ghost" href="#access">Start free trial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head"><h2>Frequently asked questions</h2></div>
+      <details>
+        <summary>Does it really work on any website?</summary>
+        <p>Yes. Rankora crawls your site, learns its CSS and layout, and produces standalone HTML pages that look like the rest of your site. Drop them in a folder, push them over a webhook, or let Rankora post to WordPress. If your site serves HTML, Rankora can publish to it.</p>
+      </details>
+      <details>
+        <summary>Is AI-generated content safe for SEO?</summary>
+        <p>Volume without judgment isn't. That's why Rankora is approval-first: it drafts, you decide. Articles are grounded in your real search data, written in your site's voice, and shipped at a pace you control — the opposite of the mass-publishing pattern Google demotes.</p>
+      </details>
+      <details>
+        <summary>What does the AI Visibility Score actually measure?</summary>
+        <p>Each month Rankora queries ChatGPT, Perplexity and Gemini with your target keywords and records whether your brand and pages are cited in the answers. You get a per-keyword score over time — so "optimized for AI search" stops being a slogan and becomes a number.</p>
+      </details>
+      <details>
+        <summary>Where does the writing come from?</summary>
+        <p>Claude, Anthropic's frontier model family, with a brand-voice profile built from your own site. On the BYO Key plan you connect your own Anthropic API key and pay cents per article directly.</p>
+      </details>
+      <details>
+        <summary>Do I need Google Search Console?</summary>
+        <p>It's the best fuel — connecting it (or importing its CSV export) unlocks opportunity detection from queries you already rank #11–50 for. Without it, Rankora still mines live search suggestions for your topics.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="final" id="access">
+    <div class="wrap">
+      <h2>Be first in line</h2>
+      <p>Rankora is in private beta — the engine is live and publishing real pages today. Early access opens soon.</p>
+      <a class="btn" href="mailto:hello@tryrankora.com?subject=Rankora%20early%20access">Request early access</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo" style="font-size:16px">Rank<span>ora</span></div>
+    <div>© 2026 Rankora. SEO autopilot that proves its results.</div>
+  </div>
+</footer>
+
+</body>
+</html>
