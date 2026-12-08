@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO Blog Without a CMS: How to Run One on Any Site | Rankora</title>
+<meta name="description" content="SEO blog without a CMS? Publish rankable HTML articles on a static site, custom app or simple builder: URLs, sitemap, schema, internal links and upkeep.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://tryrankora.com/blog/seo-without-cms/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rankora">
+<meta property="og:title" content="SEO Blog Without a CMS: How to Run One on Any Site | Rankora">
+<meta property="og:description" content="SEO blog without a CMS? Publish rankable HTML articles on a static site, custom app or simple builder: URLs, sitemap, schema, internal links and upkeep.">
+<meta property="og:url" content="https://tryrankora.com/blog/seo-without-cms/">
+<meta property="og:image" content="https://tryrankora.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SEO Blog Without a CMS: How to Run One on Any Site | Rankora">
+<meta name="twitter:description" content="SEO blog without a CMS? Publish rankable HTML articles on a static site, custom app or simple builder: URLs, sitemap, schema, internal links and upkeep.">
+<meta name="twitter:image" content="https://tryrankora.com/og.png">
+<link rel="alternate" type="application/rss+xml" title="Rankora blog" href="https://tryrankora.com/blog/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"How to Run an SEO Blog Without a CMS","description":"SEO blog without a CMS? Publish rankable HTML articles on a static site, custom app or simple builder: URLs, sitemap, schema, internal links and upkeep.","url":"https://tryrankora.com/blog/seo-without-cms/","mainEntityOfPage":"https://tryrankora.com/blog/seo-without-cms/","datePublished":"2026-12-08","dateModified":"2026-12-08","image":"https://tryrankora.com/og.png","wordCount":1643,"author":{"@type":"Organization","name":"Rankora","url":"https://tryrankora.com/"},"publisher":{"@type":"Organization","@id":"https://tryrankora.com/#org","name":"Rankora","logo":{"@type":"ImageObject","url":"https://tryrankora.com/favicon.svg"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tryrankora.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tryrankora.com/blog/"},{"@type":"ListItem","position":3,"name":"How to Run an SEO Blog Without a CMS","item":"https://tryrankora.com/blog/seo-without-cms/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you do SEO without a CMS?","acceptedAnswer":{"@type":"Answer","text":"Yes. Google ranks individual pages, not the software that produced them. A standalone HTML page with a clean URL, a unique title and meta description, a canonical tag, structured data, internal links and a sitemap entry can rank as well as a WordPress post."}},{"@type":"Question","name":"Should my blog be in a subfolder or on a subdomain?","acceptedAnswer":{"@type":"Answer","text":"Google says it can handle both, but a subfolder like yoursite.com/blog/ is usually simpler. You manage one domain, one sitemap and one Search Console property, and the blog sits next to the pages it links to. Use a subdomain only if your platform can't serve files under a subfolder."}},{"@type":"Question","name":"Do I need a sitemap if my blog only has a few posts?","acceptedAnswer":{"@type":"Answer","text":"It isn't strictly required, but it's worth the five minutes. A sitemap submitted in Google Search Console helps Google find new pages faster and lets you see how many of your URLs are indexed. Add each new article to it when you publish."}},{"@type":"Question","name":"Will Google index blog posts rendered with JavaScript?","acceptedAnswer":{"@type":"Answer","text":"Google can render JavaScript, but rendering can be delayed and other crawlers, including some AI systems, may not run it at all. The safest approach is to serve blog articles as HTML that already contains the full text. Check by opening View Source on a published page."}},{"@type":"Question","name":"How do I keep a hand-built blog consistent as it grows?","acceptedAnswer":{"@type":"Answer","text":"Use one article template that loads your main stylesheet, keep a single list of posts with slug, title, date and summary, and run a short checklist before every publish. Always add a 301 redirect if you change a URL, and review older posts every quarter."}}]}]}</script>
+<style>
+  :root { --bg:#0b0f14; --bg2:#0e141b; --panel:#121820; --line:#1f2935; --text:#e8eaed; --muted:#8b97a3; --accent:#39c07a; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; line-height:1.7; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
+  header { position:sticky; top:0; z-index:10; background:rgba(11,15,20,.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .nav { display:flex; align-items:center; gap:28px; padding:16px 24px; }
+  .logo { font-size:21px; font-weight:800; letter-spacing:.5px; color:var(--text); }
+  .logo span { color:var(--accent); } a.logo:hover { text-decoration:none; }
+  .nav a.item { color:var(--muted); font-size:14.5px; } .nav a.item:hover { color:var(--text); text-decoration:none; }
+  .nav .cta { margin-left:auto; }
+  .btn { display:inline-block; background:var(--accent); color:#06130c; font-weight:700; padding:11px 22px; border-radius:10px; font-size:15px; }
+  .btn:hover { background:#46d98c; text-decoration:none; }
+  main { padding:48px 0 70px; }
+  .crumbs { color:var(--muted); font-size:13.5px; margin-bottom:18px; }
+  .crumbs a { color:var(--muted); } .crumbs a:hover { color:var(--text); }
+  article, .narrow { max-width:740px; margin:0 auto; }
+  h1 { font-size:40px; line-height:1.15; font-weight:800; letter-spacing:-.5px; }
+  .meta { color:var(--muted); font-size:14px; margin:14px 0 30px; }
+  .body h2 { font-size:26px; line-height:1.25; margin:42px 0 12px; letter-spacing:-.2px; }
+  .body h3 { font-size:19px; margin:28px 0 8px; }
+  .body p, .body ul, .body ol { margin:0 0 16px; font-size:17px; color:#d3d8de; }
+  .body li { margin:6px 0; } .body ul, .body ol { padding-left:24px; }
+  .body strong { color:var(--text); }
+  .body blockquote { background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:18px 22px; margin:24px 0; }
+  .body blockquote p { margin:0; font-size:16.5px; }
+  .body code { background:var(--panel); border:1px solid var(--line); border-radius:5px; padding:1px 6px; font-size:15px; }
+  .tbl { overflow-x:auto; margin:22px 0; }
+  .body table { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); font-size:15px; }
+  .body th, .body td { padding:12px 14px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+  .body th { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.6px; }
+  .ctabox { background:linear-gradient(135deg, rgba(57,192,122,.12), rgba(57,192,122,.03)); border:1px solid rgba(57,192,122,.4); border-radius:14px; padding:26px 28px; margin:40px 0; }
+  .ctabox h2 { font-size:22px; margin:0 0 8px; }
+  .ctabox p { color:var(--muted); margin:0 0 16px; }
+  .faqs h2 { font-size:26px; margin:46px 0 14px; }
+  details { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 20px; margin-bottom:10px; }
+  details summary { cursor:pointer; font-weight:600; font-size:16px; }
+  details div { color:var(--muted); padding-top:8px; font-size:15.5px; }
+  .related h2 { font-size:22px; margin:46px 0 14px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:18px; }
+  .card { display:block; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:22px; color:var(--text); }
+  .card:hover { border-color:var(--accent); text-decoration:none; }
+  .card h3 { font-size:17.5px; line-height:1.35; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:14.5px; }
+  .card small { display:block; color:var(--muted); font-size:12.5px; margin-top:12px; }
+  .lede { color:var(--muted); font-size:18px; margin:14px 0 36px; max-width:640px; }
+  footer { border-top:1px solid var(--line); padding:30px 0 40px; color:var(--muted); font-size:13.5px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  @media (max-width:760px) { h1 { font-size:31px; } .nav { gap:16px; } .nav a.item { display:none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/">Rank<span>ora</span></a>
+    <a class="item" href="/#how">How it works</a>
+    <a class="item" href="/#pricing">Pricing</a>
+    <a class="item" href="/blog/">Blog</a>
+    <a class="btn cta" href="/#pricing">Get started</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+  <article>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/blog/">Blog</a> › How to Run an SEO Blog Without a CMS</nav>
+    <h1>How to Run an SEO Blog Without a CMS</h1>
+    <p class="meta">By the Rankora team · <time datetime="2026-12-08">December 8, 2026</time> · 7 min read</p>
+    <div class="body">
+<p>If your site is a static site, a custom app or a page from a simple builder, someone has probably told you that you need WordPress to &quot;do SEO.&quot; You don&#39;t. Google doesn&#39;t rank content management systems. It ranks pages. A plain HTML file at a clean URL, with the right tags and a few links pointing to it, can rank as well as any WordPress post.</p>
+<p>A CMS mostly gives you convenience: a template, an index page, a sitemap plugin, a box for your meta description. Without one, you set up those pieces yourself once. After that, publishing is a repeatable pattern. This guide walks through it.</p>
+<blockquote>
+<p><strong>In short:</strong> You can run an SEO blog without a CMS by publishing each article as a standalone HTML page in a /blog/ folder on your own domain. Google ranks pages, not platforms. What matters is a crawlable URL, a unique title and meta description, a canonical tag, structured data, internal links and an up-to-date XML sitemap submitted in Google Search Console.</p>
+</blockquote>
+<h2>What a CMS does for SEO, and what replaces it</h2>
+<p>The SEO work a CMS handles maps directly to files you can create yourself:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>CMS feature</th>
+<th>Without a CMS</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Post template</td>
+<td>One HTML template that uses your existing stylesheet</td>
+</tr>
+<tr>
+<td>Permalinks</td>
+<td>One folder per article: <code>/blog/your-slug/index.html</code></td>
+</tr>
+<tr>
+<td>Blog archive</td>
+<td>A <code>/blog/</code> page you update when you publish</td>
+</tr>
+<tr>
+<td>SEO plugin (title, meta, canonical)</td>
+<td>Tags written into each page&#39;s <code>&lt;head&gt;</code></td>
+</tr>
+<tr>
+<td>Schema plugin</td>
+<td>A JSON-LD block in each page</td>
+</tr>
+<tr>
+<td>Sitemap plugin</td>
+<td>A <code>sitemap.xml</code> file you update on publish</td>
+</tr>
+<tr>
+<td>&quot;Related posts&quot; widget</td>
+<td>Internal links you add by hand</td>
+</tr>
+</tbody></table></div>
+<p>None of this needs a database. It needs a template and a checklist.</p>
+<h2>Step 1: Pick a folder and a URL pattern</h2>
+<p>Put the blog in a subfolder on your main domain: <code>yoursite.com/blog/</code>. Google has said it can handle both subfolders and subdomains, but a subfolder is simpler. You get one domain, one sitemap and one Search Console property, and the blog sits right next to the pages you want it to link to.</p>
+<p>Give each article its own folder with an <code>index.html</code> inside:</p>
+<ul>
+<li>File: <code>/blog/how-to-price-a-bathroom-remodel/index.html</code></li>
+<li>URL: <code>yoursite.com/blog/how-to-price-a-bathroom-remodel/</code></li>
+</ul>
+<p>Most hosts serve that folder at the clean URL automatically. A few rules for slugs:</p>
+<ol>
+<li>Use lowercase words separated by hyphens.</li>
+<li>Lead with the main phrase people search for.</li>
+<li>Leave out dates, so you can update the article later without changing the URL.</li>
+<li>Pick one style, with or without a trailing slash, and use it everywhere: links, canonical tags and the sitemap.</li>
+</ol>
+<h2>Step 2: Build one article template that matches your site</h2>
+<p>A blog that looks bolted on loses readers fast. The easiest fix is to start from your own site:</p>
+<ol>
+<li>Copy an existing page that has your header, footer and navigation.</li>
+<li>Delete the page-specific content in the middle.</li>
+<li>Save it as <code>blog-template.html</code>.</li>
+</ol>
+<p>Link to the same CSS file your main pages use instead of pasting in a second copy of your styles. That way a design change updates the blog too. Then add a few article-specific styles: a body text size of 16–18px, a line length of roughly 65–75 characters, and clear spacing for headings, lists and tables.</p>
+<p>If your site is a custom app whose header is a JavaScript component, you have two options. You can render blog pages through the app on the server or at build time, or you can copy the rendered header HTML into a static template. Either works, as long as the final HTML a crawler receives already contains the article text.</p>
+<h2>Step 3: Put the essentials in every page&#39;s head</h2>
+<p>Every article needs these tags. Copy this into your template and fill it in per post:</p>
+<pre><code class="language-html">&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+  &lt;title&gt;How to Price a Bathroom Remodel | Acme Builders&lt;/title&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;What a bathroom remodel costs, line by line, and how to get an accurate quote.&quot;&gt;
+  &lt;link rel=&quot;canonical&quot; href=&quot;https://yoursite.com/blog/how-to-price-a-bathroom-remodel/&quot;&gt;
+  &lt;meta property=&quot;og:title&quot; content=&quot;How to Price a Bathroom Remodel&quot;&gt;
+  &lt;meta property=&quot;og:type&quot; content=&quot;article&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;/styles.css&quot;&gt;
+&lt;/head&gt;
+</code></pre>
+<p>In the body, use one <code>&lt;h1&gt;</code>, keep <code>&lt;h2&gt;</code> and <code>&lt;h3&gt;</code> headings in order, write descriptive alt text for images, and show a visible publish or updated date.</p>
+<h2>Step 4: Add structured data by hand</h2>
+<p>Structured data tells search engines and AI systems what the page is. For a blog article, three types cover most needs:</p>
+<ul>
+<li><strong>Article</strong>: headline, author, publish date, modified date.</li>
+<li><strong>BreadcrumbList</strong>: Home › Blog › This article.</li>
+<li><strong>FAQPage</strong>: only if the page has a visible FAQ section.</li>
+</ul>
+<p>Here is a minimal Article block. It goes inside <code>&lt;head&gt;</code> or at the end of <code>&lt;body&gt;</code>:</p>
+<pre><code class="language-html">&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Article&quot;,
+  &quot;headline&quot;: &quot;How to Price a Bathroom Remodel&quot;,
+  &quot;datePublished&quot;: &quot;2026-12-08&quot;,
+  &quot;dateModified&quot;: &quot;2026-12-08&quot;,
+  &quot;author&quot;: {&quot;@type&quot;: &quot;Organization&quot;, &quot;name&quot;: &quot;Acme Builders&quot;}
+}
+&lt;/script&gt;
+</code></pre>
+<p>Check every new page with Google&#39;s Rich Results Test or the Schema Markup Validator before you publish. One note: since 2023, Google shows FAQ rich results mainly for well-known government and health sites. FAQ markup still describes your content clearly, but don&#39;t expect the dropdowns to appear in search results.</p>
+<h2>Step 5: Build the blog index and internal links</h2>
+<p>Hand-built blogs most often fail on internal links, not content. A page nothing links to is an orphan, and orphans get crawled slowly or not at all.</p>
+<ul>
+<li><strong>The /blog/ page.</strong> List every article with its title, a one-line summary and a link, newest first.</li>
+<li><strong>Article to article.</strong> Link each new post to two to four related posts, using descriptive anchor text.</li>
+<li><strong>Article to money pages.</strong> Link to the service or product page the article supports.</li>
+<li><strong>Main site to blog.</strong> Put a Blog link in your navigation or footer, and link your strongest articles from relevant service pages.</li>
+</ul>
+<p>When you publish, go back to one or two older posts and add a link to the new one. That one habit replaces the &quot;related posts&quot; widget.</p>
+<h2>Step 6: Keep a sitemap and tell Google about it</h2>
+<p>Create <code>/sitemap.xml</code> in your site root and add a <code>&lt;url&gt;</code> entry for each article:</p>
+<pre><code class="language-xml">&lt;url&gt;
+  &lt;loc&gt;https://yoursite.com/blog/how-to-price-a-bathroom-remodel/&lt;/loc&gt;
+  &lt;lastmod&gt;2026-12-08&lt;/lastmod&gt;
+&lt;/url&gt;
+</code></pre>
+<p>Then:</p>
+<ol>
+<li>Add <code>Sitemap: https://yoursite.com/sitemap.xml</code> to your <code>robots.txt</code>.</li>
+<li>Submit the sitemap once in Google Search Console under <strong>Sitemaps</strong>.</li>
+<li>For each new article, paste its URL into <strong>URL Inspection</strong> and click <strong>Request indexing</strong>.</li>
+</ol>
+<p>Only change <code>lastmod</code> when the content actually changes. Google has said it ignores the field on sites where it&#39;s consistently inaccurate.</p>
+<h2>Step 7: Write about queries you can win</h2>
+<p>A perfectly built page still needs a topic people search for. The best starting point is your own Search Console data. Look for queries where you already get impressions but rank around positions 11–50. Google already connects you to those topics, so a focused article has a realistic shot at moving up. Our guide to <a href="/blog/search-console-keyword-opportunities/">finding keyword opportunities in Google Search Console</a> walks through the filters step by step.</p>
+<p>If you use AI to draft, edit before you publish. Google cares about whether a page is useful, not how it was written. There&#39;s more on that in <a href="/blog/ai-content-seo-google/">Is AI content bad for SEO?</a>. Clear structure, a short summary near the top and an FAQ also make your pages easier for AI assistants to quote. See <a href="/blog/how-to-rank-in-chatgpt/">how to get your business cited by ChatGPT</a>.</p>
+<h2>Keeping a CMS-free blog maintainable</h2>
+<p>The setup is a one-time job. Upkeep is where hand-built blogs drift. These habits keep yours tidy:</p>
+<ul>
+<li><strong>Keep one list of posts.</strong> A spreadsheet or a small <code>posts.json</code> file with slug, title, date and summary. Update the blog index and sitemap from it. If you&#39;re comfortable with a short script, generate both files from that list automatically.</li>
+<li><strong>Never change a URL without a 301 redirect.</strong> Use <code>_redirects</code> on Netlify or Cloudflare Pages, <code>vercel.json</code> on Vercel, <code>.htaccess</code> on Apache, or a <code>return 301</code> rule in Nginx.</li>
+<li><strong>Check what crawlers see.</strong> Open View Source on a published article, not the browser inspector. If the article text isn&#39;t in the raw HTML, your app is rendering it with JavaScript, and indexing will be slower and less reliable.</li>
+<li><strong>Use a pre-publish checklist.</strong> Title, meta description, canonical, one h1, schema validated, two to four internal links, sitemap updated, blog index updated.</li>
+<li><strong>Review quarterly.</strong> Update facts, refresh the <code>dateModified</code> and <code>lastmod</code> values for posts you actually changed, and fix any broken links.</li>
+</ul>
+<h2>Notes for common setups</h2>
+<p><strong>Static site hosts</strong> (Netlify, Vercel, Cloudflare Pages, GitHub Pages): drop the <code>/blog/</code> folder into your published directory and deploy. Nothing else is required.</p>
+<p><strong>Custom apps</strong> (Express, Django, Rails and so on): serve a static <code>/blog/</code> directory alongside your app routes. Make sure your app&#39;s catch-all route doesn&#39;t intercept <code>/blog/</code> URLs and return an empty shell.</p>
+<p><strong>Simple site builders</strong>: if your builder has a built-in blog, use it. If it only supports landing pages, you can host the blog on a static host and point a subdomain like <code>blog.yoursite.com</code> to it. Some hosts and CDNs can also proxy a subfolder to a separate site, which keeps everything under <code>/blog/</code>.</p>
+<h2>Where Rankora fits</h2>
+<p>If you&#39;d rather not hand-build every page, <a href="/#how">Rankora</a> does most of this pattern for you. It reads your site&#39;s colors, fonts, tone of voice and page map from your URL. It picks topics from your Search Console export and live Google autocomplete suggestions, focusing on queries you already rank around positions 11–50 for. Then it writes each article as a finished, standalone HTML page styled like your site, with Article, Breadcrumb and FAQPage structured data, a citable summary and internal links. Nothing goes live until you approve it, and you upload the page to any site that can serve HTML. Plans start at $9/month. See <a href="/#pricing">pricing</a>.</p>
+
+    </div>
+    <aside class="ctabox">
+      <h2>Let Rankora find and draft your next article</h2>
+      <p>Rankora turns your Search Console data into articles styled like your site, and nothing goes live until you approve it. Month to month from $5, cancel anytime.</p>
+      <a class="btn" href="/#pricing">See plans</a>
+    </aside>
+    <section class="faqs"><h2>Frequently asked questions</h2>
+      <details><summary>Can you do SEO without a CMS?</summary><div><p>Yes. Google ranks individual pages, not the software that produced them. A standalone HTML page with a clean URL, a unique title and meta description, a canonical tag, structured data, internal links and a sitemap entry can rank as well as a WordPress post.</p>
+</div></details>
+      <details><summary>Should my blog be in a subfolder or on a subdomain?</summary><div><p>Google says it can handle both, but a subfolder like yoursite.com/blog/ is usually simpler. You manage one domain, one sitemap and one Search Console property, and the blog sits next to the pages it links to. Use a subdomain only if your platform can&#39;t serve files under a subfolder.</p>
+</div></details>
+      <details><summary>Do I need a sitemap if my blog only has a few posts?</summary><div><p>It isn&#39;t strictly required, but it&#39;s worth the five minutes. A sitemap submitted in Google Search Console helps Google find new pages faster and lets you see how many of your URLs are indexed. Add each new article to it when you publish.</p>
+</div></details>
+      <details><summary>Will Google index blog posts rendered with JavaScript?</summary><div><p>Google can render JavaScript, but rendering can be delayed and other crawlers, including some AI systems, may not run it at all. The safest approach is to serve blog articles as HTML that already contains the full text. Check by opening View Source on a published page.</p>
+</div></details>
+      <details><summary>How do I keep a hand-built blog consistent as it grows?</summary><div><p>Use one article template that loads your main stylesheet, keep a single list of posts with slug, title, date and summary, and run a short checklist before every publish. Always add a 301 redirect if you change a URL, and review older posts every quarter.</p>
+</div></details>
+    </section>
+  </article>
+  <section class="related narrow"><h2>Keep reading</h2><div class="cards"><a class="card" href="/blog/soro-alternative/"><h3>Soro Alternative: Rankora vs Soro Compared (2026)</h3><p>Looking for a Soro alternative? A fair 2026 comparison of Soro and Rankora on price, publishing, keyword sources and approval, plus how to choose.</p><small>December 8, 2026 · 7 min read</small></a><a class="card" href="/blog/ai-seo-tool-small-business/"><h3>AI SEO Tool for Small Business: How to Choose and Use One</h3><p>AI SEO tool for small business owners: what to automate, what to keep human, red flags to avoid, and a simple monthly workflow that fits in a few hours.</p><small>December 8, 2026 · 7 min read</small></a><a class="card" href="/blog/search-console-keyword-opportunities/"><h3>Google Search Console Keyword Opportunities: 7-Step Guide</h3><p>Find Google Search Console keyword opportunities in positions 11-50, group them by intent, and decide whether to write new pages or improve existing ones.</p><small>December 8, 2026 · 7 min read</small></a></div></section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="/" style="font-size:16px">Rank<span>ora</span></a>
+    <div><a href="/blog/">Blog</a> · <a href="/#pricing">Pricing</a> · <a href="mailto:hello@tryrankora.com">hello@tryrankora.com</a></div>
+    <div>© 2026 Rankora. SEO autopilot that proves its results.</div>
+  </div>
+</footer>
+</body>
+</html>

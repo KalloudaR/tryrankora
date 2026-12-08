@@ -3,17 +3,39 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rankora — SEO Autopilot That Proves Its Results</title>
-<meta name="description" content="Rankora finds keywords from your real Google Search Console data, writes articles you approve, publishes to any website — no CMS needed — and shows you the rankings it earned.">
+<title>Rankora: AI SEO Autopilot You Approve | From $5/mo</title>
+<meta name="description" content="AI SEO tool for small businesses: Rankora turns your Search Console data into articles styled like your site. You approve every page. Plans from $5/mo.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Rankora — SEO Autopilot That Proves Its Results">
+<meta property="og:title" content="Rankora: AI SEO Autopilot You Approve">
 <meta property="og:description" content="Real search data in. Native pages out. You approve every article, and the scoreboard shows what ranked.">
 <meta property="og:site_name" content="Rankora">
 <meta property="og:url" content="https://tryrankora.com/">
+<meta property="og:image" content="https://tryrankora.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <link rel="canonical" href="https://tryrankora.com/">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rankora: AI SEO Autopilot You Approve">
+<meta name="twitter:description" content="Real search data in. Native pages out. You approve every article, and the scoreboard shows what ranked.">
+<meta name="twitter:image" content="https://tryrankora.com/og.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Rankora","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"SEO autopilot that uses your real search data, publishes to any website, and proves its results.","offers":[{"@type":"Offer","name":"Starter","price":"9","priceCurrency":"USD"},{"@type":"Offer","name":"Growth","price":"19","priceCurrency":"USD"},{"@type":"Offer","name":"BYO Key","price":"5","priceCurrency":"USD"}]}
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://tryrankora.com/#org","name":"Rankora","url":"https://tryrankora.com/","logo":"https://tryrankora.com/favicon.svg","email":"hello@tryrankora.com"},
+{"@type":"WebSite","@id":"https://tryrankora.com/#website","name":"Rankora","url":"https://tryrankora.com/","publisher":{"@id":"https://tryrankora.com/#org"}},
+{"@type":"SoftwareApplication","name":"Rankora","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://tryrankora.com/","description":"AI SEO autopilot that turns your real search data into approval-first articles styled like your own website.","publisher":{"@id":"https://tryrankora.com/#org"},"offers":[
+{"@type":"Offer","name":"Starter","price":"9","priceCurrency":"USD","url":"https://buy.stripe.com/9B6fZg6iB2Vveno1tocbC00","priceSpecification":{"@type":"UnitPriceSpecification","price":"9","priceCurrency":"USD","billingDuration":"P1M"}},
+{"@type":"Offer","name":"Growth","price":"19","priceCurrency":"USD","url":"https://buy.stripe.com/9B614m36pcw56UW2xscbC01","priceSpecification":{"@type":"UnitPriceSpecification","price":"19","priceCurrency":"USD","billingDuration":"P1M"}},
+{"@type":"Offer","name":"BYO Key","price":"5","priceCurrency":"USD","url":"https://buy.stripe.com/eVq4gydL367Hcfg3BwcbC02","priceSpecification":{"@type":"UnitPriceSpecification","price":"5","priceCurrency":"USD","billingDuration":"P1M"}}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does it really work on any website?","acceptedAnswer":{"@type":"Answer","text":"Yes. Rankora crawls your site, learns its colors, fonts and layout, and produces standalone HTML pages that look like the rest of your site. If your site can serve an HTML page, Rankora can publish to it. Automatic WordPress and webhook publishing are coming soon."}},
+{"@type":"Question","name":"Is AI-generated content safe for SEO?","acceptedAnswer":{"@type":"Answer","text":"Volume without judgment isn't. Rankora is approval-first: it drafts, you decide. Articles are grounded in your real search data, written in your site's voice, and published at a pace you control."}},
+{"@type":"Question","name":"What happens after I subscribe?","acceptedAnswer":{"@type":"Answer","text":"Within one business day we email you to connect your website. Rankora learns your site, proposes keywords, and your first drafts arrive in your approval queue and client portal."}},
+{"@type":"Question","name":"Can I cancel anytime?","acceptedAnswer":{"@type":"Answer","text":"Yes. Plans are month to month with no contract. Email hello@tryrankora.com and we cancel before your next billing date."}},
+{"@type":"Question","name":"Where does the writing come from?","acceptedAnswer":{"@type":"Answer","text":"Claude, Anthropic's frontier model family, with a brand-voice profile built from your own site. On the BYO Key plan you connect your own Anthropic API key and pay cents per article directly."}},
+{"@type":"Question","name":"Do I need Google Search Console?","acceptedAnswer":{"@type":"Answer","text":"It's the best fuel. Importing its performance export unlocks opportunities from queries you already rank #11-50 for; a direct connection is coming soon. Without it, Rankora still mines live search suggestions for your topics."}}]}
+]}
 </script>
 <style>
   :root {
@@ -28,7 +50,7 @@
   .wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
 
   header { position:sticky; top:0; z-index:10; background:rgba(11,15,20,.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
-  .nav { display:flex; align-items:center; gap:28px; padding:16px 0; }
+  .nav { display:flex; align-items:center; gap:28px; padding:16px 24px; }
   .logo { font-size:21px; font-weight:800; letter-spacing:.5px; color:var(--text); }
   .logo span { color:var(--accent); }
   .nav a.item { color:var(--muted); font-size:14.5px; }
@@ -100,6 +122,11 @@
   details summary { cursor:pointer; font-weight:600; font-size:15.5px; }
   details p { color:var(--muted); padding-top:10px; font-size:15px; }
 
+  .posts { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  a.post { display:block; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:22px; color:var(--text); }
+  a.post:hover { border-color:var(--accent); }
+  a.post h3 { font-size:17px; line-height:1.35; margin-bottom:8px; }
+  a.post p { color:var(--muted); font-size:14.5px; }
   .final { text-align:center; padding:90px 0; }
   .final h2 { font-size:36px; }
   .final p { color:var(--muted); font-size:17px; margin:14px auto 30px; max-width:520px; }
@@ -110,7 +137,7 @@
   @media (max-width:860px) {
     .hero { grid-template-columns:1fr; padding-top:56px; }
     h1 { font-size:34px; }
-    .grid, .steps, .plans { grid-template-columns:1fr; }
+    .grid, .steps, .plans, .posts { grid-template-columns:1fr; }
     .strip .wrap { grid-template-columns:repeat(2,1fr); }
     .nav { gap:16px; } .nav a.item { display:none; }
   }
@@ -125,7 +152,8 @@
     <a class="item" href="#features">Why Rankora</a>
     <a class="item" href="#pricing">Pricing</a>
     <a class="item" href="#faq">FAQ</a>
-    <a class="btn cta" href="#access">Get early access</a>
+    <a class="item" href="/blog/">Blog</a>
+    <a class="btn cta" href="#pricing">Get started</a>
   </div>
 </header>
 
@@ -136,10 +164,10 @@
       <h1>SEO content that <em>proves</em> it works</h1>
       <p class="sub">Rankora finds keywords from your real Google Search Console data, writes articles you approve, publishes them to any website — no CMS required — and then shows you exactly what ranked.</p>
       <div class="hero-ctas">
-        <a class="btn" href="#access">Get early access</a>
+        <a class="btn" href="#pricing">See plans, from $5/mo</a>
         <a class="btn ghost" href="#how">See how it works</a>
       </div>
-      <div class="hero-note">Works with WordPress, static sites, custom apps — anything that serves HTML.</div>
+      <div class="hero-note">Works with WordPress, static sites, custom apps — anything that serves HTML. Cancel anytime.</div>
     </div>
     <div class="term">
       <div class="term-bar"><i></i><i></i><i></i></div>
@@ -163,7 +191,7 @@
       <div class="stat"><b>~$0.11</b><span>typical cost per article</span></div>
       <div class="stat"><b>Any site</b><span>no CMS or plugin required</span></div>
       <div class="stat"><b>100%</b><span>of articles approved by you</span></div>
-      <div class="stat"><b>1 click</b><span>from approval to published page</span></div>
+      <div class="stat"><b>Your look</b><span>pages styled like your own site</span></div>
     </div>
   </div>
 
@@ -184,7 +212,7 @@
         </div>
         <div class="step">
           <h3>Publish anywhere, then watch the scoreboard</h3>
-          <p>Approved articles ship as finished pages styled like your site — to WordPress, a folder, a webhook, or plain HTML. Then Rankora tracks what each page earns.</p>
+          <p>Approved articles ship as finished HTML pages styled like your site, ready for any host. Then Rankora tracks the clicks and rankings each page earns. (Automatic WordPress and webhook publishing: coming soon.)</p>
         </div>
       </div>
     </div>
@@ -200,22 +228,22 @@
         <div class="card">
           <div class="ico">📊</div>
           <h3>Your data, not a black box</h3>
-          <p>Keyword targets come from queries your site already gets impressions for in Google Search Console — the highest-probability wins in SEO — plus live autocomplete mining. Every article has a reason to exist, and you can see it.</p>
+          <p>Keyword targets come from queries your site already gets impressions for in Google Search Console — the highest-probability wins in SEO — plus live autocomplete mining. Every article has a reason to exist, and you can see it. (Import your Search Console export today; a direct connection is coming soon.)</p>
         </div>
         <div class="card">
           <div class="ico">🧩</div>
           <h3>No CMS? No problem</h3>
-          <p>Other tools need WordPress or Shopify. Rankora reads your site's own design and emits finished HTML pages that look native — so custom apps, static sites and hand-built sites get real content pages too.</p>
+          <p>Most tools are built around a CMS plugin. Rankora reads your site's own design and emits finished HTML pages that look native — so custom apps, static sites and hand-built sites get real content pages too.</p>
         </div>
         <div class="card">
           <div class="ico">✅</div>
           <h3>Approval-first, not spray-and-pray</h3>
-          <p>Google actively demotes mass-produced AI content. Rankora queues drafts for your one-click review, with a volume dial from one a week to daily. Your brand never publishes anything you haven't seen.</p>
+          <p>Google actively demotes mass-produced AI content. Rankora queues drafts for your one-click review, and you choose the pace. Your brand never publishes anything you haven't seen.</p>
         </div>
         <div class="card">
           <div class="ico">🤖</div>
-          <h3>AI search visibility you can measure</h3>
-          <p>FAQ schema, citable summary blocks and entity-rich writing get you quoted by ChatGPT, Perplexity and Gemini — and Rankora checks monthly whether your brand is actually being cited, as a tracked score. Not a vague promise.</p>
+          <h3>Built for AI search</h3>
+          <p>Every article ships with FAQ schema, a citable summary block and entity-rich writing — the structure ChatGPT, Perplexity and Gemini quote from. Coming soon: the AI Visibility Score, a monthly check of whether your brand is actually being cited.</p>
         </div>
       </div>
     </div>
@@ -229,11 +257,11 @@
       <table class="cmp">
         <tr><th></th><th>Rankora</th><th>Typical autopilot</th></tr>
         <tr><td>Keyword source</td><td class="yes">Your Search Console data</td><td class="no">Black box</td></tr>
-        <tr><td>Works without a CMS</td><td class="yes">Yes — native HTML export</td><td class="no">No</td></tr>
-        <tr><td>Publishing model</td><td class="yes">You approve every article</td><td class="meh">Auto-publishes daily</td></tr>
+        <tr><td>Page design</td><td class="yes">Learns your site's own look</td><td class="meh">Template or CMS theme</td></tr>
+        <tr><td>Publishing model</td><td class="yes">You approve every article</td><td class="meh">Auto-publish is the default</td></tr>
         <tr><td>Results reporting</td><td class="yes">Per-article rank &amp; click scoreboard</td><td class="no">Other customers' charts</td></tr>
-        <tr><td>"Ranks on ChatGPT"</td><td class="yes">Measured monthly, per keyword</td><td class="meh">Claimed, unexplained</td></tr>
-        <tr><td>Cost model</td><td class="yes">From $5/mo, bring your own AI key</td><td class="no">$39+/mo subscription</td></tr>
+        <tr><td>"Ranks on ChatGPT"</td><td class="yes">Citable structure now; per-keyword score coming soon</td><td class="meh">Claimed, unexplained</td></tr>
+        <tr><td>Cost model</td><td class="yes">From $5/mo, bring your own AI key</td><td class="meh">Higher fixed subscription</td></tr>
       </table>
     </div>
   </section>
@@ -242,7 +270,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>Simple pricing</h2>
-        <p>Every plan includes site learning, Search Console opportunities, the approval queue, and native publishing. 14-day free trial — an actual trial, no card required.</p>
+        <p>Every plan includes site learning, Search Console opportunities, the approval queue, and native HTML pages. Month to month, cancel anytime. Secure checkout by Stripe.</p>
       </div>
       <div class="plans">
         <div class="plan">
@@ -254,7 +282,7 @@
             <li>GSC keyword opportunities</li>
             <li>Approval queue &amp; native export</li>
           </ul>
-          <a class="btn ghost" href="#access">Start free trial</a>
+          <a class="btn ghost" href="https://buy.stripe.com/9B6fZg6iB2Vveno1tocbC00" rel="nofollow">Choose Starter</a>
         </div>
         <div class="plan hot">
           <h3>Growth</h3>
@@ -262,11 +290,11 @@
           <ul>
             <li>30 articles per month</li>
             <li>3 websites</li>
-            <li>AI Visibility Score (ChatGPT / Perplexity / Gemini)</li>
             <li>Rank &amp; click scoreboard</li>
-            <li>Content refresh suggestions</li>
+            <li>AI Visibility Score (coming soon)</li>
+            <li>Content refresh suggestions (coming soon)</li>
           </ul>
-          <a class="btn" href="#access">Start free trial</a>
+          <a class="btn" href="https://buy.stripe.com/9B614m36pcw56UW2xscbC01" rel="nofollow">Choose Growth</a>
         </div>
         <div class="plan">
           <h3>BYO Key</h3>
@@ -277,7 +305,7 @@
             <li>You pay AI costs directly (~$0.11/article)</li>
             <li>All core features</li>
           </ul>
-          <a class="btn ghost" href="#access">Start free trial</a>
+          <a class="btn ghost" href="https://buy.stripe.com/eVq4gydL367Hcfg3BwcbC02" rel="nofollow">Choose BYO Key</a>
         </div>
       </div>
     </div>
@@ -288,15 +316,23 @@
       <div class="sec-head"><h2>Frequently asked questions</h2></div>
       <details>
         <summary>Does it really work on any website?</summary>
-        <p>Yes. Rankora crawls your site, learns its CSS and layout, and produces standalone HTML pages that look like the rest of your site. Drop them in a folder, push them over a webhook, or let Rankora post to WordPress. If your site serves HTML, Rankora can publish to it.</p>
+        <p>Yes. Rankora crawls your site, learns its colors, fonts and layout, and produces standalone HTML pages that look like the rest of your site. If your site can serve an HTML page, Rankora can publish to it. Automatic WordPress and webhook publishing are coming soon.</p>
       </details>
       <details>
         <summary>Is AI-generated content safe for SEO?</summary>
         <p>Volume without judgment isn't. That's why Rankora is approval-first: it drafts, you decide. Articles are grounded in your real search data, written in your site's voice, and shipped at a pace you control — the opposite of the mass-publishing pattern Google demotes.</p>
       </details>
       <details>
-        <summary>What does the AI Visibility Score actually measure?</summary>
-        <p>Each month Rankora queries ChatGPT, Perplexity and Gemini with your target keywords and records whether your brand and pages are cited in the answers. You get a per-keyword score over time — so "optimized for AI search" stops being a slogan and becomes a number.</p>
+        <summary>What happens after I subscribe?</summary>
+        <p>Within one business day we email you to connect your website. Rankora learns your site, proposes keywords, and your first drafts arrive in your approval queue and client portal.</p>
+      </details>
+      <details>
+        <summary>Can I cancel anytime?</summary>
+        <p>Yes. Plans are month to month with no contract. Email <a href="mailto:hello@tryrankora.com">hello@tryrankora.com</a> and we cancel before your next billing date.</p>
+      </details>
+      <details>
+        <summary>What will the AI Visibility Score measure? (coming soon)</summary>
+        <p>Each month Rankora will query ChatGPT, Perplexity and Gemini with your target keywords and record whether your brand and pages are cited in the answers — a per-keyword score over time, so "optimized for AI search" becomes a number instead of a slogan.</p>
       </details>
       <details>
         <summary>Where does the writing come from?</summary>
@@ -304,16 +340,24 @@
       </details>
       <details>
         <summary>Do I need Google Search Console?</summary>
-        <p>It's the best fuel — connecting it (or importing its CSV export) unlocks opportunity detection from queries you already rank #11–50 for. Without it, Rankora still mines live search suggestions for your topics.</p>
+        <p>It's the best fuel — importing its performance export unlocks opportunities from queries you already rank #11–50 for (a direct connection is coming soon). Without it, Rankora still mines live search suggestions for your topics.</p>
       </details>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head"><h2>From the blog</h2><p>Practical SEO guides you can use with or without Rankora.</p></div>
+      <!--BLOG:START--><div class="posts"><a class="post" href="/blog/ai-seo-tool-small-business/"><h3>AI SEO Tool for Small Business: How to Choose and Use One</h3><p>AI SEO tool for small business owners: what to automate, what to keep human, red flags to avoid, and a simple monthly workflow that fits in a few hours.</p></a><a class="post" href="/blog/search-console-keyword-opportunities/"><h3>Google Search Console Keyword Opportunities: 7-Step Guide</h3><p>Find Google Search Console keyword opportunities in positions 11-50, group them by intent, and decide whether to write new pages or improve existing ones.</p></a><a class="post" href="/blog/how-to-rank-in-chatgpt/"><h3>How to Rank in ChatGPT: A Practical GEO Guide (2026)</h3><p>How to rank in ChatGPT, Perplexity and Gemini: get crawled, answer questions directly, write citable summaries, add FAQ schema and earn mentions. Honest steps.</p></a><a class="post" href="/blog/ai-content-seo-google/"><h3>Is AI Content Bad for SEO? What Google Actually Says</h3><p>Is AI content bad for SEO? Not by itself. Here's what Google's policies penalize, what gets sites hurt, and how to use AI writing safely with human review.</p></a><a class="post" href="/blog/seo-without-cms/"><h3>SEO Blog Without a CMS: How to Run One on Any Site</h3><p>SEO blog without a CMS? Publish rankable HTML articles on a static site, custom app or simple builder: URLs, sitemap, schema, internal links and upkeep.</p></a><a class="post" href="/blog/soro-alternative/"><h3>Soro Alternative: Rankora vs Soro Compared (2026)</h3><p>Looking for a Soro alternative? A fair 2026 comparison of Soro and Rankora on price, publishing, keyword sources and approval, plus how to choose.</p></a></div><!--BLOG:END-->
     </div>
   </section>
 
   <section class="final" id="access">
     <div class="wrap">
-      <h2>Be first in line</h2>
-      <p>Rankora is in private beta — the engine is live and publishing real pages today. Early access opens soon.</p>
-      <a class="btn" href="mailto:hello@tryrankora.com?subject=Rankora%20early%20access">Request early access</a>
+      <h2>Start ranking this month</h2>
+      <p>The engine is live and publishing real pages for real businesses today. Pick a plan, and we'll have your first drafts in your queue within days.</p>
+      <a class="btn" href="#pricing">See plans</a>
+      <p style="margin-top:18px;font-size:14px">Questions first? <a href="mailto:hello@tryrankora.com?subject=Rankora%20question">hello@tryrankora.com</a></p>
     </div>
   </section>
 </main>
@@ -321,6 +365,7 @@
 <footer>
   <div class="wrap">
     <div class="logo" style="font-size:16px">Rank<span>ora</span></div>
+    <div><a href="/blog/">Blog</a> · <a href="#pricing">Pricing</a> · <a href="mailto:hello@tryrankora.com">hello@tryrankora.com</a></div>
     <div>© 2026 Rankora. SEO autopilot that proves its results.</div>
   </div>
 </footer>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google Search Console Keyword Opportunities: 7-Step Guide | Rankora</title>
+<meta name="description" content="Find Google Search Console keyword opportunities in positions 11-50, group them by intent, and decide whether to write new pages or improve existing ones.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://tryrankora.com/blog/search-console-keyword-opportunities/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rankora">
+<meta property="og:title" content="Google Search Console Keyword Opportunities: 7-Step Guide | Rankora">
+<meta property="og:description" content="Find Google Search Console keyword opportunities in positions 11-50, group them by intent, and decide whether to write new pages or improve existing ones.">
+<meta property="og:url" content="https://tryrankora.com/blog/search-console-keyword-opportunities/">
+<meta property="og:image" content="https://tryrankora.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Google Search Console Keyword Opportunities: 7-Step Guide | Rankora">
+<meta name="twitter:description" content="Find Google Search Console keyword opportunities in positions 11-50, group them by intent, and decide whether to write new pages or improve existing ones.">
+<meta name="twitter:image" content="https://tryrankora.com/og.png">
+<link rel="alternate" type="application/rss+xml" title="Rankora blog" href="https://tryrankora.com/blog/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"How to Find Keyword Opportunities in Google Search Console (Step by Step)","description":"Find Google Search Console keyword opportunities in positions 11-50, group them by intent, and decide whether to write new pages or improve existing ones.","url":"https://tryrankora.com/blog/search-console-keyword-opportunities/","mainEntityOfPage":"https://tryrankora.com/blog/search-console-keyword-opportunities/","datePublished":"2026-12-08","dateModified":"2026-12-08","image":"https://tryrankora.com/og.png","wordCount":1696,"author":{"@type":"Organization","name":"Rankora","url":"https://tryrankora.com/"},"publisher":{"@type":"Organization","@id":"https://tryrankora.com/#org","name":"Rankora","logo":{"@type":"ImageObject","url":"https://tryrankora.com/favicon.svg"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tryrankora.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tryrankora.com/blog/"},{"@type":"ListItem","position":3,"name":"How to Find Keyword Opportunities in Google Search Console (Step by Step)","item":"https://tryrankora.com/blog/search-console-keyword-opportunities/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a keyword opportunity in Google Search Console?","acceptedAnswer":{"@type":"Answer","text":"It's a query your site already appears for in Google, usually ranking in positions 11–50, with a meaningful number of impressions but few clicks. Google already connects your site to the topic, so a better or more focused page has a realistic chance of moving onto page one."}},{"@type":"Question","name":"Why focus on positions 11–50 instead of the top 10?","acceptedAnswer":{"@type":"Answer","text":"Queries in positions 1–10 are already on page one, so the main work there is improving titles and descriptions to earn more clicks. Queries beyond position 50 usually need much more work. Positions 11–50 are where Google already sees partial relevance, so improving a page can move it to page one."}},{"@type":"Question","name":"Why doesn't my Search Console export include all my queries?","acceptedAnswer":{"@type":"Answer","text":"The export from the Search Console interface is capped at 1,000 rows, and Google hides rare queries for privacy, so your query rows won't add up to the chart totals. To get more rows, filter the table before exporting or use Looker Studio or the Search Console API."}},{"@type":"Question","name":"Should I write a new article or update the page that already ranks?","acceptedAnswer":{"@type":"Answer","text":"Update the existing page if its purpose matches the query's intent, for example a service page ranking for a service query. Write a new article if the ranking page is a poor fit, such as a homepage ranking for a how-to question, or if no page clearly owns the topic. If two of your pages split the same query, consider merging them."}},{"@type":"Question","name":"How long does it take to see results after improving a page?","acceptedAnswer":{"@type":"Answer","text":"It varies by site and competition. Request indexing through URL Inspection after you make changes, then give it at least four weeks before judging. Compare the last 28 days with the previous period in the Performance report, filtered to that page."}}]}]}</script>
+<style>
+  :root { --bg:#0b0f14; --bg2:#0e141b; --panel:#121820; --line:#1f2935; --text:#e8eaed; --muted:#8b97a3; --accent:#39c07a; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; line-height:1.7; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
+  header { position:sticky; top:0; z-index:10; background:rgba(11,15,20,.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .nav { display:flex; align-items:center; gap:28px; padding:16px 24px; }
+  .logo { font-size:21px; font-weight:800; letter-spacing:.5px; color:var(--text); }
+  .logo span { color:var(--accent); } a.logo:hover { text-decoration:none; }
+  .nav a.item { color:var(--muted); font-size:14.5px; } .nav a.item:hover { color:var(--text); text-decoration:none; }
+  .nav .cta { margin-left:auto; }
+  .btn { display:inline-block; background:var(--accent); color:#06130c; font-weight:700; padding:11px 22px; border-radius:10px; font-size:15px; }
+  .btn:hover { background:#46d98c; text-decoration:none; }
+  main { padding:48px 0 70px; }
+  .crumbs { color:var(--muted); font-size:13.5px; margin-bottom:18px; }
+  .crumbs a { color:var(--muted); } .crumbs a:hover { color:var(--text); }
+  article, .narrow { max-width:740px; margin:0 auto; }
+  h1 { font-size:40px; line-height:1.15; font-weight:800; letter-spacing:-.5px; }
+  .meta { color:var(--muted); font-size:14px; margin:14px 0 30px; }
+  .body h2 { font-size:26px; line-height:1.25; margin:42px 0 12px; letter-spacing:-.2px; }
+  .body h3 { font-size:19px; margin:28px 0 8px; }
+  .body p, .body ul, .body ol { margin:0 0 16px; font-size:17px; color:#d3d8de; }
+  .body li { margin:6px 0; } .body ul, .body ol { padding-left:24px; }
+  .body strong { color:var(--text); }
+  .body blockquote { background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:18px 22px; margin:24px 0; }
+  .body blockquote p { margin:0; font-size:16.5px; }
+  .body code { background:var(--panel); border:1px solid var(--line); border-radius:5px; padding:1px 6px; font-size:15px; }
+  .tbl { overflow-x:auto; margin:22px 0; }
+  .body table { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); font-size:15px; }
+  .body th, .body td { padding:12px 14px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+  .body th { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.6px; }
+  .ctabox { background:linear-gradient(135deg, rgba(57,192,122,.12), rgba(57,192,122,.03)); border:1px solid rgba(57,192,122,.4); border-radius:14px; padding:26px 28px; margin:40px 0; }
+  .ctabox h2 { font-size:22px; margin:0 0 8px; }
+  .ctabox p { color:var(--muted); margin:0 0 16px; }
+  .faqs h2 { font-size:26px; margin:46px 0 14px; }
+  details { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 20px; margin-bottom:10px; }
+  details summary { cursor:pointer; font-weight:600; font-size:16px; }
+  details div { color:var(--muted); padding-top:8px; font-size:15.5px; }
+  .related h2 { font-size:22px; margin:46px 0 14px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:18px; }
+  .card { display:block; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:22px; color:var(--text); }
+  .card:hover { border-color:var(--accent); text-decoration:none; }
+  .card h3 { font-size:17.5px; line-height:1.35; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:14.5px; }
+  .card small { display:block; color:var(--muted); font-size:12.5px; margin-top:12px; }
+  .lede { color:var(--muted); font-size:18px; margin:14px 0 36px; max-width:640px; }
+  footer { border-top:1px solid var(--line); padding:30px 0 40px; color:var(--muted); font-size:13.5px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  @media (max-width:760px) { h1 { font-size:31px; } .nav { gap:16px; } .nav a.item { display:none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/">Rank<span>ora</span></a>
+    <a class="item" href="/#how">How it works</a>
+    <a class="item" href="/#pricing">Pricing</a>
+    <a class="item" href="/blog/">Blog</a>
+    <a class="btn cta" href="/#pricing">Get started</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+  <article>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/blog/">Blog</a> › How to Find Keyword Opportunities in Google Search Console (Step by Step)</nav>
+    <h1>How to Find Keyword Opportunities in Google Search Console (Step by Step)</h1>
+    <p class="meta">By the Rankora team · <time datetime="2026-12-08">December 8, 2026</time> · 7 min read</p>
+    <div class="body">
+<p>Your best keyword ideas are probably already in Google Search Console. Every query your site appears for, even on page three, is logged in the Performance report with its impressions, clicks, and average position. The hard part is knowing which rows to act on.</p>
+<p>This guide covers the full process:</p>
+<ol>
+<li>Export the data.</li>
+<li>Filter for queries ranking in positions 11–50.</li>
+<li>Find which page ranks for each query.</li>
+<li>Group the queries by intent.</li>
+<li>Decide whether each one needs a new article or a better existing page.</li>
+<li>Prioritize.</li>
+<li>Track whether it worked.</li>
+</ol>
+<p>You need a verified Search Console property with a few months of data and a spreadsheet.</p>
+<h2>What counts as a keyword opportunity in Search Console</h2>
+<blockquote>
+<p><strong>In short:</strong> Google Search Console keyword opportunities are queries where your site already appears in search results but ranks just outside page one, typically positions 11–50, with meaningful impressions and few clicks. Google already connects your site to these queries, so improving an existing page or publishing a focused new one is usually a faster path to traffic than chasing keywords you don&#39;t rank for at all.</p>
+</blockquote>
+<p>Why 11–50?</p>
+<ul>
+<li><strong>Positions 1–10</strong> are page one. You&#39;re already visible, so the work there is mostly improving titles and descriptions to earn more clicks.</li>
+<li><strong>Positions beyond 50</strong> usually mean Google sees your site as only loosely relevant. Moving those often takes more than one article.</li>
+<li><strong>Positions 11–50</strong> are the middle ground. Google has tested your page against the query and found it partly relevant. A clearer, more complete answer can move it.</li>
+</ul>
+<h2>Step 1: Export the Performance report</h2>
+<ol>
+<li>Open Search Console and select your property.</li>
+<li>Go to <strong>Performance → Search results</strong>.</li>
+<li>Make sure <strong>Search type</strong> is set to <strong>Web</strong>.</li>
+<li>Set the date range to <strong>Last 3 months</strong>. That&#39;s enough data to smooth out daily swings and recent enough to reflect your current pages. If your site gets little traffic, use 6 or 12 months instead.</li>
+<li>Click all four metric cards (<strong>Total clicks</strong>, <strong>Total impressions</strong>, <strong>Average CTR</strong>, <strong>Average position</strong>) so they all appear as columns.</li>
+<li>Stay on the <strong>Queries</strong> tab below the chart.</li>
+<li>Click <strong>Export</strong> in the top right and choose Google Sheets, Excel, or CSV.</li>
+</ol>
+<p>If you choose CSV, you get a zip file with several files inside. You want <code>Queries.csv</code> for now. Keep <code>Pages.csv</code> for later.</p>
+<p>Two limits to know:</p>
+<ul>
+<li><strong>The export caps at 1,000 rows.</strong> Most small business sites fit inside that. If yours doesn&#39;t, filter the table before exporting (for example, position greater than 10), or pull the data through Looker Studio or the Search Console API.</li>
+<li><strong>Some queries are hidden for privacy.</strong> Google leaves out rare queries, so your query rows won&#39;t add up to the totals in the chart. That&#39;s normal.</li>
+</ul>
+<h2>Step 2: Filter for positions 11–50 with impressions but few clicks</h2>
+<p>Your export has five columns: query, clicks, impressions, CTR, and position. Apply three filters:</p>
+<ul>
+<li><strong>Position between 11 and 50.</strong></li>
+<li><strong>Impressions above a minimum.</strong> The right threshold depends on your site. For a small local business, 20 or more impressions over three months can be meaningful. For a site with more traffic, start at 100.</li>
+<li><strong>Low clicks.</strong> Zero to a handful is what you&#39;re looking for.</li>
+</ul>
+<p>In Google Sheets, if your export is on a tab named <code>Queries</code>, this formula on a new tab does the first two filters at once:</p>
+<p><code>=FILTER(Queries!A2:E, Queries!E2:E&gt;=11, Queries!E2:E&lt;=50, Queries!C2:C&gt;=20)</code></p>
+<p>Sort the result by impressions, highest first. Then clean the list:</p>
+<ul>
+<li><strong>Remove branded queries</strong> (your company name). You&#39;ll get those clicks anyway.</li>
+<li><strong>Remove queries you can&#39;t serve</strong>, such as a service you don&#39;t offer or a city you don&#39;t cover.</li>
+<li><strong>Mark near-duplicates.</strong> Plural vs. singular, or reworded versions of the same question. Don&#39;t delete them. You&#39;ll group them in Step 4.</li>
+</ul>
+<p>Optional: add an <strong>Opportunity</strong> column that divides impressions by position. It&#39;s a rough sort order, not science. It simply favors queries with high impressions and better positions.</p>
+<h2>Step 3: Find which page ranks for each query</h2>
+<p>The export lists queries and pages in separate files, so you can&#39;t see which URL ranks for which query. Check this inside Search Console instead:</p>
+<ol>
+<li>In the Performance report, click a query in the table. This adds a Query filter.</li>
+<li>Switch to the <strong>Pages</strong> tab. You&#39;ll see which URL (or URLs) earned impressions for that query.</li>
+</ol>
+<p>Do this for your top 20–30 opportunities and add a <strong>Ranking URL</strong> column to your sheet.</p>
+<p>If two or more URLs split impressions for the same query, note it. That usually means the pages compete with each other (keyword cannibalization), and neither one ranks well.</p>
+<p>The reverse view is also useful. Filter by a single page, then open the Queries tab. You&#39;ll often find topics that page only mentions in passing but that Google already tests it for.</p>
+<h2>Step 4: Group queries by intent</h2>
+<p>Here&#39;s a hypothetical example: a bookkeeping firm in Denver after Steps 1–3.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Query</th>
+<th>Impressions</th>
+<th>Avg. position</th>
+<th>Intent</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>bookkeeping for contractors</td>
+<td>410</td>
+<td>14.2</td>
+<td>Commercial</td>
+</tr>
+<tr>
+<td>how to categorize subcontractor payments</td>
+<td>230</td>
+<td>27.8</td>
+<td>Informational</td>
+</tr>
+<tr>
+<td>contractor bookkeeping checklist</td>
+<td>180</td>
+<td>22.5</td>
+<td>Informational</td>
+</tr>
+<tr>
+<td>bookkeeper denver pricing</td>
+<td>150</td>
+<td>12.6</td>
+<td>Transactional</td>
+</tr>
+<tr>
+<td>quickbooks job costing setup</td>
+<td>95</td>
+<td>38.1</td>
+<td>Informational</td>
+</tr>
+</tbody></table></div>
+<p>Sort every query into one of four intent buckets:</p>
+<ul>
+<li><strong>Informational:</strong> &quot;how to,&quot; &quot;what is,&quot; &quot;checklist,&quot; &quot;guide.&quot; The searcher wants an answer, so the right page is usually an article.</li>
+<li><strong>Commercial:</strong> &quot;best,&quot; &quot;vs,&quot; &quot;for [audience],&quot; &quot;alternatives.&quot; The searcher is comparing options. A detailed service page or comparison page fits.</li>
+<li><strong>Transactional:</strong> &quot;pricing,&quot; &quot;cost,&quot; &quot;near me,&quot; &quot;hire.&quot; The searcher is ready to act. A service or pricing page fits.</li>
+<li><strong>Navigational:</strong> someone else&#39;s brand name. Usually skip these.</li>
+</ul>
+<p>Next, cluster the queries. Ask whether one page could fully satisfy someone searching each of them. Not sure? Search both queries in Google. If the top results overlap heavily, Google treats them as one topic, and one page can target both. If the results are different, plan separate pages.</p>
+<h2>Step 5: Decide whether to write a new article or improve an existing page</h2>
+<p>This is where most of the value is. Use these rules.</p>
+<h3>Improve the existing page when</h3>
+<ul>
+<li>A relevant page already ranks for the cluster.</li>
+<li>That page&#39;s purpose matches the query&#39;s intent.</li>
+</ul>
+<p>Typical improvements:</p>
+<ul>
+<li>Add a section that answers the query directly.</li>
+<li>Use the query&#39;s wording in an H2.</li>
+<li>Update the title tag if the query is the page&#39;s main topic.</li>
+<li>Add a short FAQ.</li>
+<li>Link to the page from related pages using descriptive anchor text.</li>
+</ul>
+<h3>Write a new article when</h3>
+<ul>
+<li><strong>The ranking page is a poor fit.</strong> For example, your homepage ranks at position 35 for a &quot;how to&quot; question. Forcing a tutorial into your homepage or a service page usually makes both jobs worse.</li>
+<li><strong>No page clearly owns the query.</strong> Impressions are spread thin across unrelated URLs.</li>
+<li><strong>The cluster is big enough</strong> to deserve a page of its own.</li>
+</ul>
+<h3>Consolidate when</h3>
+<ul>
+<li>Two of your pages split the same query and both are stuck on page two or three.</li>
+<li>Merge the weaker page into the stronger one and add a 301 redirect.</li>
+</ul>
+<p>Here&#39;s how that plays out in the example:</p>
+<ul>
+<li><strong>&quot;bookkeeper denver pricing&quot;</strong> improves the existing pricing or service page.</li>
+<li><strong>&quot;bookkeeping for contractors&quot;</strong> improves the contractor service page, if one exists.</li>
+<li><strong>&quot;how to categorize subcontractor payments&quot;</strong> and <strong>&quot;contractor bookkeeping checklist&quot;</strong> become one or two new articles that link to that service page.</li>
+</ul>
+<p>Whichever path you choose, the page has to be genuinely better than what currently ranks on page one: more specific, more current, easier to act on. That standard matters even more if you use AI to draft. We cover it in <a href="/blog/ai-content-seo-google/">Is AI content bad for SEO?</a>. If your site has no CMS for publishing new articles, see <a href="/blog/seo-without-cms/">SEO blogging without a CMS</a>.</p>
+<h2>Step 6: Prioritize</h2>
+<p>You won&#39;t fix 80 queries this month, so work in this order:</p>
+<ol>
+<li><strong>Positions 11–20 with the most impressions.</strong> These are closest to page one.</li>
+<li><strong>Transactional and commercial queries</strong> before informational ones, if leads and sales are the goal.</li>
+<li><strong>Page improvements</strong> before new articles. They&#39;re usually faster to ship.</li>
+</ol>
+<p>Pick 5 to 10 items a month. A steady monthly rhythm beats a one-time burst.</p>
+<h2>Step 7: Track the results</h2>
+<ol>
+<li><strong>Log a baseline before you change anything.</strong> Record the query, the URL, the change date, and the last 28 days of clicks, impressions, and average position.</li>
+<li><strong>Request indexing.</strong> After you publish or update, paste the URL into <strong>URL Inspection</strong> and click <strong>Request indexing</strong>.</li>
+<li><strong>Wait.</strong> Rankings often move around for a while after a change. Give it at least four weeks before judging.</li>
+<li><strong>Compare periods.</strong> In the Performance report, open the date filter, choose the <strong>Compare</strong> tab, and compare the last 28 days with the previous period. Add a Page filter for the URL, then check the Queries tab.</li>
+<li><strong>Write down what happened.</strong> Did the position improve? Did clicks rise? Did new related queries appear?</li>
+</ol>
+<p>New related queries showing up for a page is a good sign, even if the main target hasn&#39;t moved yet. It means Google is reading the page as more relevant to the topic.</p>
+<p>Then repeat the process monthly. As you add content, new queries will move into the 11–50 range.</p>
+<h2>Where Rankora fits</h2>
+<p>If you&#39;d rather not run this spreadsheet every month, Rankora automates most of it.</p>
+<ul>
+<li><strong>Finding keywords:</strong> you import your Search Console performance export as a CSV (a direct Search Console connection is coming soon). Rankora focuses on queries you already rank for in positions 11–50 and adds live Google autocomplete suggestions.</li>
+<li><strong>Drafting:</strong> it writes articles styled like your site. Every draft waits in an approval queue, and nothing publishes until you approve it.</li>
+<li><strong>Tracking:</strong> reporting shows Search Console snapshots over time, including per-query ranking wins.</li>
+</ul>
+<p>See <a href="/#how">how Rankora works</a> or <a href="/#pricing">compare plans</a>, starting at $9/month.</p>
+
+    </div>
+    <aside class="ctabox">
+      <h2>Let Rankora find and draft your next article</h2>
+      <p>Rankora turns your Search Console data into articles styled like your site, and nothing goes live until you approve it. Month to month from $5, cancel anytime.</p>
+      <a class="btn" href="/#pricing">See plans</a>
+    </aside>
+    <section class="faqs"><h2>Frequently asked questions</h2>
+      <details><summary>What is a keyword opportunity in Google Search Console?</summary><div><p>It&#39;s a query your site already appears for in Google, usually ranking in positions 11–50, with a meaningful number of impressions but few clicks. Google already connects your site to the topic, so a better or more focused page has a realistic chance of moving onto page one.</p>
+</div></details>
+      <details><summary>Why focus on positions 11–50 instead of the top 10?</summary><div><p>Queries in positions 1–10 are already on page one, so the main work there is improving titles and descriptions to earn more clicks. Queries beyond position 50 usually need much more work. Positions 11–50 are where Google already sees partial relevance, so improving a page can move it to page one.</p>
+</div></details>
+      <details><summary>Why doesn't my Search Console export include all my queries?</summary><div><p>The export from the Search Console interface is capped at 1,000 rows, and Google hides rare queries for privacy, so your query rows won&#39;t add up to the chart totals. To get more rows, filter the table before exporting or use Looker Studio or the Search Console API.</p>
+</div></details>
+      <details><summary>Should I write a new article or update the page that already ranks?</summary><div><p>Update the existing page if its purpose matches the query&#39;s intent, for example a service page ranking for a service query. Write a new article if the ranking page is a poor fit, such as a homepage ranking for a how-to question, or if no page clearly owns the topic. If two of your pages split the same query, consider merging them.</p>
+</div></details>
+      <details><summary>How long does it take to see results after improving a page?</summary><div><p>It varies by site and competition. Request indexing through URL Inspection after you make changes, then give it at least four weeks before judging. Compare the last 28 days with the previous period in the Performance report, filtered to that page.</p>
+</div></details>
+    </section>
+  </article>
+  <section class="related narrow"><h2>Keep reading</h2><div class="cards"><a class="card" href="/blog/how-to-rank-in-chatgpt/"><h3>How to Rank in ChatGPT: A Practical GEO Guide (2026)</h3><p>How to rank in ChatGPT, Perplexity and Gemini: get crawled, answer questions directly, write citable summaries, add FAQ schema and earn mentions. Honest steps.</p><small>December 8, 2026 · 7 min read</small></a><a class="card" href="/blog/ai-content-seo-google/"><h3>Is AI Content Bad for SEO? What Google Actually Says</h3><p>Is AI content bad for SEO? Not by itself. Here's what Google's policies penalize, what gets sites hurt, and how to use AI writing safely with human review.</p><small>December 8, 2026 · 7 min read</small></a><a class="card" href="/blog/seo-without-cms/"><h3>SEO Blog Without a CMS: How to Run One on Any Site</h3><p>SEO blog without a CMS? Publish rankable HTML articles on a static site, custom app or simple builder: URLs, sitemap, schema, internal links and upkeep.</p><small>December 8, 2026 · 7 min read</small></a></div></section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="/" style="font-size:16px">Rank<span>ora</span></a>
+    <div><a href="/blog/">Blog</a> · <a href="/#pricing">Pricing</a> · <a href="mailto:hello@tryrankora.com">hello@tryrankora.com</a></div>
+    <div>© 2026 Rankora. SEO autopilot that proves its results.</div>
+  </div>
+</footer>
+</body>
+</html>
