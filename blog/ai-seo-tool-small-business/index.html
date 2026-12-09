@@ -36,6 +36,23 @@
   .nav .cta { margin-left:auto; }
   .btn { display:inline-block; background:var(--accent); color:#06130c; font-weight:700; padding:11px 22px; border-radius:10px; font-size:15px; }
   .btn:hover { background:#46d98c; text-decoration:none; }
+  .btn.ghost { background:transparent; color:var(--text); border:1px solid var(--line); margin-left:8px; }
+  .btn.ghost:hover { border-color:var(--muted); background:var(--panel); }
+  .form { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:28px; margin:8px 0 28px; }
+  .form label { display:block; font-weight:600; font-size:15px; margin:0 0 6px; }
+  .form .hint { display:block; color:var(--muted); font-size:13px; font-weight:400; margin-top:2px; }
+  .form input, .form select, .form textarea { width:100%; background:#0a0e13; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font:inherit; font-size:16px; margin-bottom:18px; }
+  .form textarea { min-height:90px; resize:vertical; }
+  .form input:focus, .form select:focus, .form textarea:focus { outline:none; border-color:var(--accent); }
+  .form button { border:0; cursor:pointer; font-family:inherit; }
+  .form button[disabled] { opacity:.6; cursor:wait; }
+  .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  .msg { display:none; border-radius:12px; padding:18px 20px; margin:0 0 24px; }
+  .msg.ok { display:block; background:rgba(57,192,122,.1); border:1px solid rgba(57,192,122,.45); }
+  .msg.err { display:block; background:rgba(224,90,90,.1); border:1px solid rgba(224,90,90,.45); }
+  .ticks { list-style:none; padding:0; margin:0 0 24px; }
+  .ticks li { padding:6px 0; color:#d3d8de; } .ticks li::before { content:"✓  "; color:var(--accent); font-weight:700; }
+  .small { color:var(--muted); font-size:13px; }
   main { padding:48px 0 70px; }
   .crumbs { color:var(--muted); font-size:13.5px; margin-bottom:18px; }
   .crumbs a { color:var(--muted); } .crumbs a:hover { color:var(--text); }
@@ -81,7 +98,7 @@
     <a class="item" href="/#how">How it works</a>
     <a class="item" href="/#pricing">Pricing</a>
     <a class="item" href="/blog/">Blog</a>
-    <a class="btn cta" href="/#pricing">Get started</a>
+    <a class="btn cta" href="/free-sample/">Free sample article</a>
   </div>
 </header>
 
@@ -185,7 +202,8 @@
     <aside class="ctabox">
       <h2>Let Rankora find and draft your next article</h2>
       <p>Rankora turns your Search Console data into articles styled like your site, and nothing goes live until you approve it. Month to month from $5, cancel anytime.</p>
-      <a class="btn" href="/#pricing">See plans</a>
+      <a class="btn" href="/free-sample/">Get a free sample article</a>
+      <a class="btn ghost" href="/#pricing">See plans</a>
     </aside>
     <section class="faqs"><h2>Frequently asked questions</h2>
       <details><summary>What is the best AI SEO tool for a small business?</summary><div><p>The best tool is one that finds keywords from your own Google Search Console data, drafts articles in your brand&#39;s voice, requires your approval before publishing, works with how your site is built, and reports results from your own data. Avoid tools that auto-publish without review or guarantee rankings.</p>
