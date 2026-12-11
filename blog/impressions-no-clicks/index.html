@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impressions but No Clicks? Fix Your Titles and Descriptions | Rankora</title>
+<meta name="description" content="Search Console shows impressions but few clicks? Find the pages, read the query, and rewrite your title and description with a process you can repeat.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://tryrankora.com/blog/impressions-no-clicks/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rankora">
+<meta property="og:title" content="Impressions but No Clicks? Fix Your Titles and Descriptions | Rankora">
+<meta property="og:description" content="Search Console shows impressions but few clicks? Find the pages, read the query, and rewrite your title and description with a process you can repeat.">
+<meta property="og:url" content="https://tryrankora.com/blog/impressions-no-clicks/">
+<meta property="og:image" content="https://tryrankora.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Impressions but No Clicks? Fix Your Titles and Descriptions | Rankora">
+<meta name="twitter:description" content="Search Console shows impressions but few clicks? Find the pages, read the query, and rewrite your title and description with a process you can repeat.">
+<meta name="twitter:image" content="https://tryrankora.com/og.png">
+<link rel="alternate" type="application/rss+xml" title="Rankora blog" href="https://tryrankora.com/blog/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"Lots of Impressions, Almost No Clicks: How to Fix Your Titles and Descriptions","description":"Search Console shows impressions but few clicks? Find the pages, read the query, and rewrite your title and description with a process you can repeat.","url":"https://tryrankora.com/blog/impressions-no-clicks/","mainEntityOfPage":"https://tryrankora.com/blog/impressions-no-clicks/","datePublished":"2026-12-11","dateModified":"2026-12-11","image":"https://tryrankora.com/og.png","wordCount":1250,"author":{"@type":"Organization","name":"Rankora","url":"https://tryrankora.com/"},"publisher":{"@type":"Organization","@id":"https://tryrankora.com/#org","name":"Rankora","logo":{"@type":"ImageObject","url":"https://tryrankora.com/favicon.svg"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tryrankora.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tryrankora.com/blog/"},{"@type":"ListItem","position":3,"name":"Lots of Impressions, Almost No Clicks: How to Fix Your Titles and Descriptions","item":"https://tryrankora.com/blog/impressions-no-clicks/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long until a new title shows in Google?","acceptedAnswer":{"@type":"Answer","text":"It depends on when Google re-crawls and re-processes your page. We cannot give a fixed time. Check the page in Search Console and compare results over time."}},{"@type":"Question","name":"Does the meta description affect ranking?","acceptedAnswer":{"@type":"Answer","text":"Google's snippet documentation does not say it does. It describes the description as a possible source for the snippet."}},{"@type":"Question","name":"Will Google use the title I wrote?","acceptedAnswer":{"@type":"Answer","text":"Not always. Google builds title links from several sources and can replace your title, for example when it does not match the page."}},{"@type":"Question","name":"What is a good CTR?","acceptedAnswer":{"@type":"Answer","text":"There is no single answer. It depends on the query and your position. Compare a page with its own past results."}}]}]}</script>
+<style>
+  :root { --bg:#0b0f14; --bg2:#0e141b; --panel:#121820; --line:#1f2935; --text:#e8eaed; --muted:#8b97a3; --accent:#39c07a; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; line-height:1.7; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
+  header { position:sticky; top:0; z-index:10; background:rgba(11,15,20,.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .nav { display:flex; align-items:center; gap:28px; padding:16px 24px; }
+  .logo { font-size:21px; font-weight:800; letter-spacing:.5px; color:var(--text); }
+  .logo span { color:var(--accent); } a.logo:hover { text-decoration:none; }
+  .nav a.item { color:var(--muted); font-size:14.5px; } .nav a.item:hover { color:var(--text); text-decoration:none; }
+  .nav .cta { margin-left:auto; }
+  .btn { display:inline-block; background:var(--accent); color:#06130c; font-weight:700; padding:11px 22px; border-radius:10px; font-size:15px; }
+  .btn:hover { background:#46d98c; text-decoration:none; }
+  .btn.ghost { background:transparent; color:var(--text); border:1px solid var(--line); margin-left:8px; }
+  .btn.ghost:hover { border-color:var(--muted); background:var(--panel); }
+  .form { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:28px; margin:8px 0 28px; }
+  .form label { display:block; font-weight:600; font-size:15px; margin:0 0 6px; }
+  .form .hint { display:block; color:var(--muted); font-size:13px; font-weight:400; margin-top:2px; }
+  .form input, .form select, .form textarea { width:100%; background:#0a0e13; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font:inherit; font-size:16px; margin-bottom:18px; }
+  .form textarea { min-height:90px; resize:vertical; }
+  .form input:focus, .form select:focus, .form textarea:focus { outline:none; border-color:var(--accent); }
+  .form button { border:0; cursor:pointer; font-family:inherit; }
+  .form button[disabled] { opacity:.6; cursor:wait; }
+  .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  .msg { display:none; border-radius:12px; padding:18px 20px; margin:0 0 24px; }
+  .msg.ok { display:block; background:rgba(57,192,122,.1); border:1px solid rgba(57,192,122,.45); }
+  .msg.err { display:block; background:rgba(224,90,90,.1); border:1px solid rgba(224,90,90,.45); }
+  .ticks { list-style:none; padding:0; margin:0 0 24px; }
+  .ticks li { padding:6px 0; color:#d3d8de; } .ticks li::before { content:"✓  "; color:var(--accent); font-weight:700; }
+  .small { color:var(--muted); font-size:13px; }
+  main { padding:48px 0 70px; }
+  .crumbs { color:var(--muted); font-size:13.5px; margin-bottom:18px; }
+  .crumbs a { color:var(--muted); } .crumbs a:hover { color:var(--text); }
+  article, .narrow { max-width:740px; margin:0 auto; }
+  h1 { font-size:40px; line-height:1.15; font-weight:800; letter-spacing:-.5px; }
+  .meta { color:var(--muted); font-size:14px; margin:14px 0 30px; }
+  .body h2 { font-size:26px; line-height:1.25; margin:42px 0 12px; letter-spacing:-.2px; }
+  .body h3 { font-size:19px; margin:28px 0 8px; }
+  .body p, .body ul, .body ol { margin:0 0 16px; font-size:17px; color:#d3d8de; }
+  .body li { margin:6px 0; } .body ul, .body ol { padding-left:24px; }
+  .body strong { color:var(--text); }
+  .body blockquote { background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:18px 22px; margin:24px 0; }
+  .body blockquote p { margin:0; font-size:16.5px; }
+  .body code { background:var(--panel); border:1px solid var(--line); border-radius:5px; padding:1px 6px; font-size:15px; }
+  .tbl { overflow-x:auto; margin:22px 0; }
+  .body table { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); font-size:15px; }
+  .body th, .body td { padding:12px 14px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+  .body th { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.6px; }
+  .ctabox { background:linear-gradient(135deg, rgba(57,192,122,.12), rgba(57,192,122,.03)); border:1px solid rgba(57,192,122,.4); border-radius:14px; padding:26px 28px; margin:40px 0; }
+  .ctabox h2 { font-size:22px; margin:0 0 8px; }
+  .ctabox p { color:var(--muted); margin:0 0 16px; }
+  .faqs h2 { font-size:26px; margin:46px 0 14px; }
+  details { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 20px; margin-bottom:10px; }
+  details summary { cursor:pointer; font-weight:600; font-size:16px; }
+  details div { color:var(--muted); padding-top:8px; font-size:15.5px; }
+  .related h2 { font-size:22px; margin:46px 0 14px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:18px; }
+  .card { display:block; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:22px; color:var(--text); }
+  .card:hover { border-color:var(--accent); text-decoration:none; }
+  .card h3 { font-size:17.5px; line-height:1.35; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:14.5px; }
+  .card small { display:block; color:var(--muted); font-size:12.5px; margin-top:12px; }
+  .lede { color:var(--muted); font-size:18px; margin:14px 0 36px; max-width:640px; }
+  footer { border-top:1px solid var(--line); padding:30px 0 40px; color:var(--muted); font-size:13.5px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  @media (max-width:760px) { h1 { font-size:31px; } .nav { gap:16px; } .nav a.item { display:none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/">Rank<span>ora</span></a>
+    <a class="item" href="/#how">How it works</a>
+    <a class="item" href="/#pricing">Pricing</a>
+    <a class="item" href="/blog/">Blog</a>
+    <a class="btn cta" href="/free-sample/">Free sample article</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+  <article>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/blog/">Blog</a> › Lots of Impressions, Almost No Clicks: How to Fix Your Titles and Descriptions</nav>
+    <h1>Lots of Impressions, Almost No Clicks: How to Fix Your Titles and Descriptions</h1>
+    <p class="meta">By the Rankora team · <time datetime="2026-12-11">December 11, 2026</time> · 5 min read</p>
+    <div class="body">
+<blockquote>
+<p>If Search Console shows many impressions but few clicks, check average position first. For pages that already rank well, rewrite the title and meta description to match the searcher&#39;s query, change one thing at a time, note the date, and compare clicks and CTR before and after.</p>
+</blockquote>
+<p>&quot;I get impressions but no clicks.&quot; If that sounds like your site, you have a good problem. An impression means Google already showed your page to someone. Getting that far is the hard part. What is left is the part you control most directly: what the result looks like, and whether it earns the click.</p>
+<p>This guide gives you a repeatable process for finding pages with that problem and rewriting their titles and descriptions. It makes no promise that a rewrite will raise your clicks. It gives you a way to test one change at a time and see what happened.</p>
+<h2>1. What the numbers mean (and what they do not)</h2>
+<p>In the Search Console Performance report, <strong>impressions</strong> count how often someone saw a link to your site on Google, <strong>clicks</strong> count visits from a result to your site, and <strong>CTR</strong> is clicks divided by impressions.</p>
+<p><strong>Average position</strong> is an average across all the impressions for a query, and the position for any one search can differ because of search history, location and other factors. So a low CTR can have two quite different causes:</p>
+<ul>
+<li>Your page sits low in the results, so few people see it or scroll to it.</li>
+<li>Your page sits high enough, but the title and description do not make a searcher want to click.</li>
+</ul>
+<p>The title and description can only fix the second cause. Keep both in mind as you work.</p>
+<p>You will not find a &quot;good CTR&quot; number in this guide. CTR varies with the query, the layout of the results page and where you rank, and we do not have a Google source for a benchmark. Compare your pages against your own earlier numbers, not against someone else&#39;s average.</p>
+<h2>2. Find the pages worth fixing</h2>
+<ol>
+<li>Open the Performance report in Search Console. If you want to work in a spreadsheet, the export steps are in our guide to <a href="/blog/search-console-keyword-opportunities/">finding keyword opportunities in Search Console</a>, so we will not repeat them here.</li>
+<li>Open the <strong>Pages</strong> tab and sort by impressions, highest first.</li>
+<li>Look for pages with many impressions and few clicks. Then check their average position. A page near the top of the results with few clicks is a better title-rewrite candidate than a page on page five, which more likely needs better content or links.</li>
+<li>Pick three to five pages. Do not rewrite everything at once, or you will not learn what worked.</li>
+</ol>
+<h2>3. Read the query, then read your own title as a searcher would</h2>
+<p>Click a page, then open its <strong>Queries</strong> tab. Each query is a question someone typed. Now read your current title and description next to that query and ask:</p>
+<ul>
+<li>Does the title say what this page answers, in words the searcher used?</li>
+<li>Is it vague, such as &quot;Home&quot; or &quot;Blog post 12&quot;? Google advises descriptive titles and says vague labels do not help.</li>
+<li>Is the same title used on several pages? Google advises distinct titles per page.</li>
+<li>Does the page actually answer the query? If not, a better title will not help, and the page needs real work first.</li>
+</ul>
+<p>Write down the top queries for each page and your current title. This is your &quot;before&quot; record.</p>
+<h2>4. Rewrite the title</h2>
+<p>Google&#39;s guidance on title links points to a short list of habits.</p>
+<ul>
+<li><strong>Be descriptive.</strong> Say what the page covers.</li>
+<li><strong>Do not stuff keywords.</strong> Repeating the same terms does not help readers and can look spammy.</li>
+<li><strong>Make it distinct.</strong> Each page gets its own title.</li>
+<li><strong>Keep the brand short.</strong> Add your site name at the start or end, once.</li>
+<li><strong>Match the visible page.</strong> Your <code>&lt;h1&gt;</code> should agree with the title. Google can replace a title that does not match the page.</li>
+</ul>
+<p>Our own working rules on top of that:</p>
+<ol>
+<li>Lead with what the page answers, using the searcher&#39;s main words naturally.</li>
+<li>Keep it readable out loud. If it sounds like a list of keywords, rewrite it.</li>
+<li>Promise only what the page delivers. A title that oversells gets the click and then the bounce.</li>
+<li>Put the important words first. Google says titles may be truncated to fit the display, and gives no fixed length. Check how your title looks in the real results rather than counting characters.</li>
+</ol>
+<p>Google may also show a different title than the one you wrote. If that happens often, look at whether your <code>&lt;title&gt;</code> and <code>&lt;h1&gt;</code> agree.</p>
+<h2>5. Rewrite the meta description</h2>
+<p>Treat the description as a suggestion to Google, not a command. Google builds snippets mainly from page content and may use your meta description when it describes the page better than the page text does. The snippet can also vary by search.</p>
+<p>What Google recommends:</p>
+<ul>
+<li>Write a unique description for each page.</li>
+<li>Make it a short, readable summary of the whole page that persuades people it is what they want.</li>
+<li>Include useful details such as the author or publication date where relevant.</li>
+<li>Skip keyword lists, and do not make it so short it says nothing.</li>
+</ul>
+<p>Our rule of thumb: write the description for the person who typed the query. Answer the question in one line, then say what else the page has.</p>
+<p>We make no claim here about whether the meta description affects ranking. Google&#39;s snippet documentation does not say, and we did not find a source for it. Treat it as a click aid.</p>
+<h2>6. Change one thing at a time, and write down the date</h2>
+<p>For each page, change either the title or the description, not both at once, and note the date. Give the change time before you judge it. We do not give a number of days, because we have no Google source for how fast changes show up. Google may need to re-crawl the page, and the old title can stay in results until it does.</p>
+<p>If you edit a title and the page also gets a new section, a new link and a different image in the same week, you cannot say what caused a change in clicks.</p>
+<h2>7. Measure before and after</h2>
+<p>Go back to the Performance report for the same page and the same queries. Compare the period before your change with a period of the same length after it. Look at clicks and CTR together with position. If position fell, a lower CTR may come from ranking, not your title.</p>
+<p>In the Performance report, open the date filter and choose <strong>Compare</strong> to see two periods side by side.</p>
+<p>Keep a simple log: page, date, old title, new title, queries, before numbers, after numbers. A spreadsheet is enough.</p>
+<h2>8. When a rewrite is not the answer</h2>
+<ul>
+<li><strong>The page does not match the query.</strong> Improve or rewrite the content first.</li>
+<li><strong>Position is low.</strong> Better ranking comes first, and a new title will not fix that.</li>
+<li><strong>Few impressions.</strong> There is not enough data to learn from. Wait or work on other pages.</li>
+</ul>
+<h2>Where Rankora fits</h2>
+<p>Rankora is an approval-first SEO product. It finds keyword opportunities from real Search Console data, drafts articles you approve before anything goes live, publishes finished HTML pages styled like your site, and shows impressions and clicks per article on a scoreboard. You can import a Search Console export today. A direct Search Console connection is <strong>coming soon</strong>. Content refresh suggestions are also <strong>coming soon</strong>, so today you do the title and description rewrite yourself with the process above.</p>
+
+    </div>
+    <aside class="ctabox">
+      <h2>Let Rankora find and draft your next article</h2>
+      <p>Rankora turns your Search Console data into articles styled like your site, and nothing goes live until you approve it. Month to month from $5, cancel anytime.</p>
+      <a class="btn" href="/free-sample/">Get a free sample article</a>
+      <a class="btn ghost" href="/#pricing">See plans</a>
+    </aside>
+    <section class="faqs"><h2>Frequently asked questions</h2>
+      <details><summary>How long until a new title shows in Google?</summary><div><p>It depends on when Google re-crawls and re-processes your page. We cannot give a fixed time. Check the page in Search Console and compare results over time.</p>
+</div></details>
+      <details><summary>Does the meta description affect ranking?</summary><div><p>Google&#39;s snippet documentation does not say it does. It describes the description as a possible source for the snippet.</p>
+</div></details>
+      <details><summary>Will Google use the title I wrote?</summary><div><p>Not always. Google builds title links from several sources and can replace your title, for example when it does not match the page.</p>
+</div></details>
+      <details><summary>What is a good CTR?</summary><div><p>There is no single answer. It depends on the query and your position. Compare a page with its own past results.</p>
+</div></details>
+    </section>
+  </article>
+  <section class="related narrow"><h2>Keep reading</h2><div class="cards"><a class="card" href="/blog/ai-seo-tool-small-business/"><h3>AI SEO Tool for Small Business: How to Choose</h3><p>AI SEO tool for small business owners: what to automate, what to keep human, red flags to avoid, and a simple monthly workflow that fits in a few hours.</p><small>December 8, 2026 · 7 min read</small></a><a class="card" href="/blog/how-to-rank-in-chatgpt/"><h3>How to Rank in ChatGPT: A Practical GEO Guide</h3><p>How to rank in ChatGPT, Perplexity and Gemini: get crawled, answer questions directly, write citable summaries, add FAQ schema, earn mentions.</p><small>December 8, 2026 · 7 min read</small></a><a class="card" href="/blog/ai-content-seo-google/"><h3>Is AI Content Bad for SEO? What Google Says</h3><p>Is AI content bad for SEO? Not by itself. See what Google's policies penalize, what hurts sites, and how to use AI writing safely.</p><small>December 8, 2026 · 7 min read</small></a></div></section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="/" style="font-size:16px">Rank<span>ora</span></a>
+    <div><a href="/blog/">Blog</a> · <a href="/#pricing">Pricing</a> · <a href="mailto:hello@tryrankora.com">hello@tryrankora.com</a></div>
+    <div>© 2026 Rankora. SEO autopilot that proves its results.</div>
+  </div>
+</footer>
+</body>
+</html>
